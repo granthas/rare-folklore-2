@@ -1,0 +1,442 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-folklore-2/rare-folklore-2/lib-ic-3072359-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-drums-of-kairwan.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ff2975f781"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales of the Saints of Pandharpur (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-drums-of-kairwan.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE DRUMS OF KAIRWAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-amir-of-afghanistan.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE AMIR OF AFGHANISTAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-voice-of-memnon.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE VOICE OF MEMNON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-falls-of-the-zambesi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE FALLS OF THE ZAMBESI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-waterfalls-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE GREAT WATERFALLS OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lest-we-forget.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. “LEST WE FORGET”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-palaestra-of-japan.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE PALAESTRA OF JAPAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pages-from-a-diary.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PAGES FROM A DIARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="humours-of-travel.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. HUMOURS OF TRAVEL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-singing-sands.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE SINGING SANDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Forsan et haec olim meminisse iuvabit.</p>
+<p>Vimeo, Aeneid i. 208. I wonper if it may be permitted to a politician to remember the days when he was only second-arily a politician, and when he found the chief zest of life in travel, not indeed in aimless and desultory travel, but in travel with that most generally unpopular of all attributes, a purpose. In my case the purpose was twofold: to see the beautiful and romantic and, above all, the ancient things of the earth—a taste which I probably share with most travellers, but which took. me preferably to distant Oriental lands; and, secondly, to see how far the study of those places and peoples would help me to form an opinion on the Eastern responsibilities and destinies of Great Britain. This was a subject in which I took from boyhood an absorbing interest, and which led me to devote many months in each year, and, after I had entered Parliament, the bulk of my Parliamentary holidays, to wanderings in all parts of Asia from the Mediterranean to the China Seas. The results of these studies were embodied long ago in books of a more or less repeat any part of that story here.</p>
+<p>But in the course of these journeys I visited many other countries and places, twice going round the world, and exploring unfrequented spots, not in Asia only, but in Europe, Africa, and America. In certain of these cases I studied rather deeply some subjects of more than ephemeral interest, I came across some remarkable persons, and I made notes of many curious scenes. I have found it a diversion, in the turmoil of public life, to put these notes into final shape, and have even thought that they might prove of interest to a larger audience.</p>
+<p>After I had spent some years in travelling and in writing about my travels, it gave me greater pleasure to be awarded the Gold Medal of the Royal Geographical Society for exploration and research than it did to become a Minister of the Crown; and every moment that I could snatch from politics—before they finally captured and tied me down—I devoted to the pursuit of my old love.</p>
+<p>Even now, if in rare moments I seek literary - distraction, it is in the perusal of works of travel and exploration that I am certain to find it; and when foreign affairs are specially vexatious or perplexing, recreation and repose come stealing in upon me from the memories of the past. I am once again in the wilds of Asia, or on the -mountain-tops, or amid the majestic monuments of bygone ages. At one moment the wonders of nature fill the picture, at another, the scarcely pages of the past unroll, and the characters written upon them a quarter of a century and more ago start again to life..</p>
+<p>On these occasions I remember, almost with a start, that it is the middle-aged and sedentary politician who in the early nineties shot Ovis Poli on the Pamirs, who nearly foundered in a typhoon off the coast of Annam, and was reported as murdered in Afghanistan. Iam again the youthful rover who was stoned by furious Spaniards on the quays of Valencia; who climbed to the crater of Etna in deep snow by night to witness the glory of the sunrise over Sicily and the Straits; who saw the cone of Adam’s Peak throw its shadow, also at sunrise, over the folded mist wreaths that smoked above the steaming valleys of Ceylon; who stayed with Amir Abdur Rahman Khan at Kabul, and with the afterwards murdered Mehtar of Chitral; who arrested the Abbot of a Korean monastery for stealing his watch and purse, and was himself arrested as a spy in Khorasan and in Wakhan; who was wrecked off the coast of Dalmatia, and explored the source of the Oxus; who wrote travel books that, mirabile dictu, still find readers and have — appreciated in value; and who even composed an Oxford Prize Essay in the cabin of. a steamer on the Nile.</p>
+<p>Sometimes, as I recall those days, I find myself reviving memories or telling tales that seem to belong to a past that is quite dead, not merely by reason of the change in. my own environment, but also because of the revolution in the conditions of travel, or in the state of the peoples and lands which I visited. For instance, in some countries where I rode thousands of weary miles on horseback, the traveller now proceeds rapidly and comfortably by carriage or motor, or even by train. In other countries—as, for instance, Korea, which at the time of my visit in 1892 was still independent and had a Court and a King—political changes have brought about a transformation not less startling. And so it comes into my mind that there may be something in the experiences of those days that may be worthy of record before I have forgotten them, and which other people will perhaps not have the chance of repeating in exactly the same way.</p>
+<p>The following pages contain these memories. They include nothing that has been published in any of my other books, and they have nothing to do with politics. They relate to many parts of the world, but principally to the East, which has always been to me the source of inspiration and ideas. Most of the papers are of no great length, and only a few are learned. Whether I ought to advertise or to apologise for the latter must be left to the judgment of my readers. All relate to places or incidents lying somewhat outside the ordinary run of travel. Had I written a volume of political memoirs, could I have hoped to escape controversy ? As it is, nothing that I have set down will, I trust, excite dispute. The genuine — traveller quarrels with nobody—except. his pre-decessors or rivals, a temptation which I have been careful to avoid. All countries are his washpot. All mankind is his friend.</p>
+<p>Perhaps the most striking testimony that I could offer to the change that has passed over the scenes of my earlier journeys—and incidentally also to the chronically unstable equilibrium - of the East—would be a reference to the dramatic fate that has befallen so many of the rulers and statesmen with whom I was brought in contact, and some of whom appear in these pages, in the days to which I refer. Shah Nasr-ed-Din of Persia, my audience with whom at Teheran in 1889 is mentioned later on, perished in 1896 by the weapon of an assassin. The ruler of Chitral with whom I stayed in 1894 was shot and killed by the half-brother who had sat at table with him and me only two months before. The Emperor of Annam, who presented me with a golden decoration at Hué in 1892, was deposed in 1907 and subsequently banished. The poor little King of Korea, who conversed with me in low whispers at Seoul in 1892, first saw his Queen murdered in the Palace and was afterwards himself forced to abdicate. His son, who struck me as the stupidest young man I ever met, shared the same fate. Deposition was the fate of the trembling figure of Norodom, the King of Cambodia, whom I visited at Pnompenh. The Amir of Bokhara, whom I saw in his capital in 1888, ee was afterwards expelled from his country and throne. Abbas Hilmi, whom Lord Cromer took me to visit at Cairo, soon after he had ascended the Khedivial throne, is also a fugitive and an exile. The life of that eminent Japanese statesman, the Marquis Ito, who was so friendly to me when I was in Japan, was cut short by the knife of an assassin. Almost alone among the Eastern potentates whose guest I was, the Amir Abdur Rahman Khan, who told me that he lived in daily fear of his life, but that his people had not the courage to kill him, died in his bed. But of his two sons with whom I used to dine at Kabul, the elder, Habibulla, was murdered in his tent, and the younger, Nasrulla, languishes in prison. His Commander-in-Chief, known as the Sipah Salar, a gigantic figure, 6 feet 8 inches in height, and of corresponding bulk, who rode at my side from Dacca to Jellalabad on my way to Kabul in 1904, died suddenly a few years later in circumstances which left little doubt that his end was not natural.</p>
+<p>Even in Europe my diaries refer to more than one similar tragedy. As far back as 1880 I recall a visit to the picturesque castle of Herrenhausen in Bavaria, where, in a room adorned exclusively with furniture and decorations in the shape of swans, I heard the steady tramp overhead, as he passed to and fro, of the mad King of Bavaria, who ended by drowning himself in a lake. I recall very clearly, and others have . related, the incidents of a dinner with King George of Greece, who came to his death at the hand of an assassin in the streets of Salonika.</p>
+<p>These incidents illustrate no more uncommon phenomenon than that the lives of monarchs and statesmen are subject to exceptional and fatal risks, particularly in the East. But as I recall the features and tones of those ill-fated victims, so famous or so prominent in their day, a chasm appears to open between me and the time when I saw them in the plenitude of their strength and power—and I seem to be almost living in a world of different circumstances and different men..</p>
+<p>I have said that this volume, which, if it be found acceptable, will be followed by a successor, is intended to be descriptive rather than didactic in object, and that I hope not so much to instruct as to entertain. But a few of my subjects may be thought to make a more sober claim, or to demand a more definite apology. The portrait of the Afghan Amir, with whom I was the only Englishman to stay at Kabul in a private and unofficial capacity, is the likeness of one of the most remarkable men of his time—a man who, had he lived in an earlier age and not been crushed, as he told me, like an earthenware pot between the rival forces of England and Russia, might have founded an Empire, and swept in a tornado of blood over Asia and even beyond it. The paper entitled “The Voice of Memnon,”’ in the investigations with regard to which I was assisted by my old Oxford tutor, J. L. Strachan — Davidson, afterwards Master of Balliol, may, I hope, be regarded as a positive contribution to historical and archaeological research. The “‘Singing Sands” is an essay on a subject which has always greatly interested me—namely, the mys- _terious moaning and muttering of the sands in desert places, as a rule far removed from ordinary ken—and which has never before been treated with the fullness which it deserves. When I began this essay I intended it merely to. be a synopsis _ of the cases of musical or sounding sands of which I had previously heard descriptions or attempted the investigation. But, as I proceeded, the subject expanded, until I found myself producing a treatise which may possibly fill a modest place in the scientific literature of travel, while the story may still appeal to the dilettante reader by reason of its mystery and romance.</p>
+<p>There are many other aspects of travel, apart from its incidents or experiences, which I should like to examine, but which must be deferred to a later volume. Among these is a study of the Philosophy of Travel—its character, history, purpose, methods, justification, and results; and - a chapter or more on the Literature of Travel— + a subject that, to the best of my knowledge, has never received attention save perhaps in the casual pages of a magazine.</p>
+<p>Here, however, I conclude with a reflection that will certainly not offend by its seriousness. . The joy of travel, while it is being pursued, lies in a good many things: in the observation of: new peoples and scenes, in the making of discoveries, in the zest of sport or adventure, in the pleasures of companionship or the excitement of new acquaintance, even in the collection of often valueless objects, and the achievement of purely illusory bargains. But I think that even more does it consist in the half-intangible but still positive memories that it leaves. One can make friends with places as well as people; and an hour’s, even a minute’s, experience in one spot may be more precious than a sojourn of months © in another. These are the intimacies that survive, and constitute a perpetual endowment. With them we can always solace the hours, whether of idleness or gloom.</p>
+<p>Whereas the experiences of life at home, even when they are not commonplace, are apt to fade © quickly, and sometimes to be completely forgotten, the incidents of travel, a quarter or even half of a century ago, stand out indelibly as though graven in steel. Each of us has his own museum of such recollections. Among mine not the least prized are these: the music of many nightingales floating across the water from the coasts of Athos; the incredible glory of Kangchenjunga as he. pierces the veils of the morning at Darjiling; the crossing of a Himalayan rope-bridge, sagging in the middle, and swaying dizzily from side to side, when only a strand of twisted twigs is, stretched between your feet and the ravening - torrent below; the first sight. of the towered _ walls, minae murorum ingentes, of Peking ; the head and shoulders of an Indian tiger emerging without a suspicion of sound from the thick jungle immediately in front of the posted sportsmen; the stupendous and terraced grandeur of Angkor Wat; the snowy spire of Teneriffe glimmering at sunrise across a hundred miles of ocean; the aethereal and ineffable beauty of the Taj.</p>
+<p>I am not going to trouble my readers by saying anything about these particular mindpictures in this book. I merely record them in passing, as a part of my own spiritual possession, just as others will have and will cherish theirs. The things that I have preferred to set down here are experiences or memories rather less personal and fugitive, which I may be justified in inviting others, even though on paper and in print only, to share, and which, here and there, may give them a few moments of entertainment or reflection.</p>
+<p><em>Scan pages 12–21 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tales_of_the_Saints_of_Pandharpur/nid=3072359">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-drums-of-kairwan.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE DRUMS OF KAIRWAN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE DRUMS OF KAIRWAN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

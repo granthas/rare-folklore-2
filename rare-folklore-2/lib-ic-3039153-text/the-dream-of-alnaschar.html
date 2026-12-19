@@ -1,0 +1,541 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-folklore-2/rare-folklore-2/lib-ic-3039153-text/the-dream-of-alnaschar.html">
+<link rel="prev" href="the-architect-and-his-idea.html">
+<link rel="next" href="the-swan-song.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ff2975f781"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. THE DREAM OF ALNASCHAR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-the-dream-of-alnaschar" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. THE DREAM OF ALNASCHAR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Chameleons (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chameleons.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHAMELEONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="touching-these-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+TOUCHING THESE TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kol-nidrei-bruch.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KOL NIDREI - BRUCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meditation-de-thais-massenet.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MEDITATION DE THAIS- MASSENET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="blue-skies-and-brown-sands.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BLUE SKIES AND BROWN SANDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sad-fate-of-a-charming-englishman-who-seduced-a-woman.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE SAD FATE OF A CHARMING ENGLISHMAN WHO SEDUCED A WOMAN OF CASHMERE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moonlight-sonata-beethoven.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MOONLIGHT SONATA— BEETHOVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skrimuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SKRIMUTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-alien.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE ALIEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="imagination.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. IMAGINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-chinamans-head.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE CHINAMAN’S HEAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ave-mariaschubert.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. AVE MARIA—SCHUBERT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-innocent.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE INNOCENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minuetboccherini.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MINUET—BOCCHERINI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-square-of-immortality.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE SQUARE OF IMMORTALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charity.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHARITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-architect-and-his-idea.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE ARCHITECT AND HIS IDEA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. THE DREAM OF ALNASCHAR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-dream-of-alnaschar.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. THE DREAM OF ALNASCHAR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-the-dream-of-alnaschar" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 THE DREAM OF ALNASCHAR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-swan-song.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE SWAN SONG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-letter.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE LETTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SIN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-the-dream-of-alnaschar" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 THE DREAM OF ALNASCHAR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-the-dream-of-alnaschar">Chapter 16: THE DREAM OF ALNASCHAR<a class="headerlink" href="#chapter-16-the-dream-of-alnaschar" title="Permanent link">&para;</a></h1>
+<h2 id="161-the-dream-of-alnaschar">16.1 THE DREAM OF ALNASCHAR<a class="headerlink" href="#161-the-dream-of-alnaschar" title="Permanent link">&para;</a></h2>
+<p>TO MISS ELLA KISPALVI.</p>
+<p>LNASCHAR, the Israelite merchant, reputed to be the richest man of ancient Athens, gave a mighty feast at his palace. Over the marble portals of the triclinium, hung, horizontally, garlands of flowers and strings of roses. The floor of the triclinium was a mass of multi-coloured mosaics and it was said that a Mogul artist from India had come to Athens to design it. At intervals, there were immense pillars of a dark brown Egyptian stone, and by the side of these carved pillars were set iron stands on which were brazen bowls, from which came the dreamy grey smoke of the intoxicating incense and rich perfumes, specially brought from Araby. On the mosaiced floor were scattered innumerable flower petals, which ‘fell about in the most lovely ruins, kicked from side to side by the feet of the Athenians.</p>
+<p>The triclinium was filled with people—old men and young men and lovely women known for their debaucheries. They reclined on the low cushioned seats and gazed with admiration at Alnaschar’s feast. The Israelite merchant was the originator of many strange debaucherics and his feasts were the envy of all the rich Athenians. In the centre of the triclinium sat the host, an old man witha clean shaven yellow face and a closely cropped head over which was set a crown of white roses. His white toga was richly perfumed and filled those, who sat on either side of him, with its heaviness. On his one side reclined a woman, young and of many lovely charms. Her shoulders and arms were white and Alnaschar gazed intently at her very fair face. Every now and then he passed his old shrunken arms roynd the woman’s waist, and then a horrible leer appeared on his pink lips. He gave her wine to drink out of a big silver goblet, the rim of which was set in little round emeralds.</p>
+<p>The slaves, the Grecians, dressed in loose white robes and the Numidians, half naked, tan about the room silently in their bare feet and filled the goblets of the guests with the wine of Thrace and the arak brought from Arabia. Huge snow flakes were found floating in the fiery liquids which played magic around the company, for as the guests drank the wines, they sang songs and laughed and men, be they young or old, crushed the women, who reclined by their sides, in the embraces of love.</p>
+<p>At each of the three tables, raised on little carved wooden boxes, rested crystal bowls of the most delicate and lovely designs. In the huge crystal bowls there were hundreds of live fishes, lovely coloured fishes. The guests according to their fastidious tastes, chose the size and the kind and the colour of the fish.</p>
+<p>The slaves entered the triclinium silently and softly, treading the rose petal ground, bearing in their hands brazen dishes in which reposed peacocks in all the variegated magical glory of their million colours. The dead bodies of the peacocks were stuffed with many fruits, crystallized with sugar and honey. The guests plucked the beautiful feathers of the peacocks, purple and blue and grey and snow white peacocks, while the colours of their feathers dazzled the eyes of the feasters.</p>
+<p>In the centre of the room there were lovely Grecian maidens, young virgins, who danced to the clash of the cymbals, the quiver of the lutes, the notes of the harps and the thin sounds of the vina played by the Indians. Their slim, supple, white bodies intoxicated the men like wine, who gazed at them. In the hands of the dancing virgins there were rose petals and lotus petals and as they danced, they threw them where ever their fancy guided them. The Numidian slaves stood at the four corners of the room with silver sprays and threw the rose water in a jet.</p>
+<p>In baskets were set about the most delicious sweets—Grecian sweets and sweets from the lands of the East and in little silver plates were set heaps of crystallized flowers.</p>
+<p>And at the portals of this palace of riches and debaucheries and feastings, there came a poor lame man in rags, and he knocked at the gates of Alnaschar. The slaves were moved with pity for the man ashe could easily have been fed, but Alnaschar, who saw the lame man in rags, ordered the slaves to drive away the beggar with blows. As the feast proceeded, the feasters were more than ever intoxicated. They could yet confusedly hear the laughter and the songs of the company and they could hear the sounds of music and they could see in a misty blur the lovely white swaying forms. There were some Athenians, who carried away by the licentiousness of the wine andthe hour, left the low cushioned chairs, and staggered, dead drunk and mad, towards the dancing girls.</p>
+<p>When all the snow-cooled Thracian wine and the arak from Araby was drunk—when no more could possibly be consumed by the feasters, then they fell on their couches in sleep.</p>
+<p>Then the room became quieter. The feasters were sleeping off their wine. The music stopped, the dancing girls left the triclinium, andthe slaves knowing that nobody was looking on, finished the rest of the food and the wine. And as Alnaschar, the Israelite, slept, he dreamt a dream.</p>
+<p>He saw in his dream, aman, clad all in black, his face masked, approaching him. The man walked without making a noise—he simply glided. The appearance of this man terrified the soul of Alnaschar, and in his sleep he screamed, ‘Begone, evil spirit!” he said, ‘“‘begone or I shall call my slaves,” and Alnaschar called unto his slaves but they came not.</p>
+<p>The black figure approached nearer and the soul of Alnaschar was cold and dumb with fear. ‘“‘Who art thou? and what dost thou want of me?”</p>
+<p>And the masked figure spake.</p>
+<p>“Tam a teacher of wisdom. I warn men such as thee of their approaching perdition. And thou, Alnaschar, shall learn wisdom from me!” and as the figure spake, he held in his hand a beauteous, rotund crystal, which he gave to the terrified merchant.</p>
+<p>“ See!” said he, “see closely, closely into this crystal and thou shalt learn wisdom.”</p>
+<p>Alnaschar held it in his hands and gazed into the crystal. The black figure of the stranger, the teacher of wisdom, left him.</p>
+<p>Alnaschar saw himself, in his old age, in rags. He was lame in one leg and he moved from house to house, in pitiable dirty tatters, He was cold at night and he burnt with the glare of the sun by day. He was often very hungry and oftener thirsty. As he gazed at the shops of the foodstuffs, he wistfully stood in front of the windows. He moved in the company of beggars. He was beaten with blows from the houses of the rich but the poor who passed him in the streets, gave him their mites. And he slept in the streets, famished and cold. And when Alnaschar looked at his lame leg and his body, he found the most awful patches on them and he hated his own self. It was leprosy—and when men passed him, they cried: ‘‘Unclean !—unclean ! —a leper !”</p>
+<p>And Alnaschar, in that awful state, hated his life and was weary of his existence and cried: “Oh, gods! grant me death!” and he heard the voice of the stranger, the teacher of wisdom, speak to him, and he said,</p>
+<p>“‘ Alnaschar, thou art a leper and lame and a beggar. Feel the agony that many others feel. When thou beatest a begeer, what must he feel ? Now thou hast learnt pain and thou art cold and hungry. ”</p>
+<p>And then Alnaschar saw that somebody put a robe of purple on his body and hid his rags and leprosy and on his head was puta crown of gold, and the people hailed him as aking. They put him in a palanquinand bore him away and the voice of the stranger spake</p>
+<p>“Learn, Alnaschar, the way of life, the philosophy of the living. Thou art a begger and a leper but thine uncleanliness is hidden from the sight of men, and thy crown of gold has dazed the living, and they have cried that thou art a king. ”</p>
+<p>Then Alnaschar saw in his dream that he was half naked and that his feeble, old body was doing the heavy labours of a common slave. He lived with the other slaves and he worked with them and he saw that they were tired and hungry and aged with work. The slaves carried large bolders up to a hill, but every time that Alnachar carried his bolders, they slipped from off his back. He could not carry them safely up the hill and the stern, stolid, custodian of the slaves, whipped his feeble back, till it bled.</p>
+<p>And the voice of the stranger spoke: ‘“Alnaschar, now thou art a slave like thine own slaves. Thou art tired and cold and hungry like thine own slaves. Thou hast felt pain that they feel and thou hast begged for mercy as they have begged. Learn how much pain thou givest to thine own slaves. ”’</p>
+<p>And Alnaschar saw himself in his dream as he was in life—he saw himself in perfumed togas and riches and the stranger, the teacher of wisdom, held him by the hand and _ took him through caverns and narrow p:ths until he came to a strange land. The stranger knocked at a gate of gold on which were set all the precious stones.</p>
+<p>“Alnaschar, the Israelite merchant of Athens, knocks for admittance! ”</p>
+<p>A vague, white, filmy figure came at the doors of gold. Alnaschar could not see the face of the figure and he could not see the halo that shone around his head.</p>
+<p>“ Alnaschar,” spake the white figure, “Art thou not ashamed to knock at the gates of Heaven? Begone, thou, evil one! begone to thine own land. Wedonot admit such as thee, here.”</p>
+<p>And Alnaschar fell on his knees and begged for mercy:</p>
+<p>“Mercy me! mercy me!’ he sobbed, ‘* Angel of God, forgive my sins.”</p>
+<p>‘‘ What hast thou done in life, Alnaschar? Thou hast lived with the rich in riches. Thou hast fed the rich and thou hast beaten the poor. Thou hast passed thy life with courtesans in wickedness. Thou hast robbed the people and built for thyself a palace. Thou hast seen evil and lived in sin. How canst thou beg for mercy and forgiveness? Thou art unclean, Alnaschar, so begone to thy land of evil.”</p>
+<p>And Alnaschar saw in his dreams once again the stranger, the teacher of wisdom, clad in black, and masked. He took the crystal away from the hands of the trembling merchant and spake:</p>
+<p>“Learn Alnaschar, the lesson of thy life. Thou wilt not obtain mercy from the Holy One for thou art unclean and wicked. ”</p>
+<p>And Alnaschar awoke and saw himself lying beside the fair figure of the courtesan and he saw the others, still sleeping off their wine—his guests lying in the disordered triclinium in the embraces of love......ccecceeee</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0197.jpg" alt="Page 197 of the scan: a picture, a plate or a page with little text." loading="lazy" width="486" height="714">
+<figcaption><strong>Scan page 197.</strong> Page 197 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 197–208 of the <a href="https://www.indianculture.gov.in/rare-books/title=Chameleons:_Merely_a_Medley_of_Prose_Poems_and_.../nid=3039153">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-architect-and-his-idea.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. THE ARCHITECT AND HIS IDEA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. THE ARCHITECT AND HIS IDEA
+</div>
+</div>
+</a>
+<a href="the-swan-song.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. THE SWAN SONG">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. THE SWAN SONG
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,743 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-folklore-2/rare-folklore-2/lib-ic-3071852-text/visakha.html">
+<link rel="prev" href="prince-fivaka.html">
+<link rel="next" href="mahaushadha-and-visakha.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ff2975f781"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. VISAKHA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-visakha" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. VISAKHA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tibetan Tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trubners-oriental-series.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRUBNER’S ORIENTAL SERIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tibetan-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. TIBETAN TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kusa-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KUSA JATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adarsamukha.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ADARSAMUKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-clever-thief.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CLEVER THIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sudhana-avadana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SUDHANA AVADANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-fivaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRINCE FIVAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. VISAKHA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="visakha.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. VISAKHA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-visakha" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 VISAKHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="mahaushadha-and-visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAHAUSHADHA AND VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahakasyapa-and-bhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAKASYAPA AND BHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="utpalavarna.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. UTPALAVARNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krisa-gautami.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KRISA GAUTAMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="susroni.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SUSRONI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-over-reached-actors.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE OVER-REACHED ACTORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dumb-cripple.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DUMB CRIPPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rshyasringa.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RSHYASRINGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VISVANTARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fulfilled-prophecy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE FULFILLED PROPHECY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE TWO BROTHERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-punishment-of-avarice.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE PUNISHMENT OF AVARICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magicians-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE MAGICIAN’S PUPIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-a-woman-requites-loved.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOW A WOMAN REQUITES LOVED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flight-of-the-beasts.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE FLIGHT OF THE BEASTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-lovers.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE FIVE LOVERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-virtuous-animals.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE VIRTUOUS ANIMALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grateful-animals-and-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE GRATEFUL ANIMALS AND THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tricked-elephants.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE TRICKED ELEPHANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wolf-and-the-sheep.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE WOLF AND THE SHEEP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oxen-as-witnesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. OXEN AS WITNESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stubborn-and-the-willing-oxen.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE STUBBORN AND THE WILLING OXEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ass-as-a-singer.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE ASS AS A SINGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-as-calumniator.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE JACKAL AS CALUMNIATOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-otters-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE TWO OTTERS AND THE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blue-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE BLUE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-hanged-by-the-ox.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE JACKAL HANGED BY THE OX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-guilty-dogs.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE GUILTY DOGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hypocritical-cat.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE HYPOCRITICAL CAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gazelle-and-the-hunter.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE GAZELLE AND THE HUNTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkevs-saved-from-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THE MONKEVS SAVED FROM DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incredulity-punished.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. INCREDULITY PUNISHED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wise-and-the-foolish-monkey.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE WISE AND THE FOOLISH MONKEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crow-with-the-golden-cap.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE CROW WITH THE GOLDEN CAP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revengeful-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE REVENGEFUL CROW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-united-pheasants.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE UNITED PHEASANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-tales-about-artists.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THREE TALES ABOUT ARTISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-visakha" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 VISAKHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-visakha">Chapter 7: VISAKHA<a class="headerlink" href="#chapter-7-visakha" title="Permanent link">&para;</a></h1>
+<h2 id="71-visakha">7.1 VISAKHA<a class="headerlink" href="#71-visakha" title="Permanent link">&para;</a></h2>
+<p>Mroapmara, the first minister of King Prasenajit of Kogala, after he had married a wife of birth like unto his own, had seven sons. To six of these he gave names at his pleasure, but the youngest one he called Vigilha. After his wife’s death he arranged marriages for his six elder sons, but they and their wives gave themselves up to dress, and troubled themselves in no wise with household affairs. The householder Mrgadhara was sitting one day absorbed in thought, resting his cheek upon his arm. A Brahman, who was on friendly terms with him, saw him sitting thus absorbed in thought, and asked him what was the cause of his behaviour. He replied, “My sons and their wives have given themselves up to dress, and do not trouble themselves alout household affairs, so that the property is going to ruin.”</p>
+<p>“Why do you not arrange a marriage for Visikha ?”</p>
+<p>“Who can tell whether he will make things better, or bring them to still oreater ruin ?”</p>
+<p>“T£ you will trust to me, I will look for a maiden for him.”</p>
+<p>The minister consented, and the Brahman went his way. In the course of his researches he came to the land of Champa. In it there lived a householder named Balannitra, whose daughter Visakha was fair to see, well pro-<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">1</a></sup> portioned, in the bloom of youth, intelligent and clever. Just as the Brahman arrived, she and some other girls who were in quest of amusement were setting out for a park. On seeing the girls, he thought that he would like to look at them a little. So he followed slowly after them, occupied in regarding them. The girls, who were for the most part of a frivolous nature, sometimes ran, sometimes skipped, sometimes rolled about, sometimes laughed, sometimes spun round, sometimes sang, and did other undignified things. But Visakha, with the utmost decorum, at an even pace walked slowly along with them. When they came to the park, the other girls undressed at the edge of the tank, entered into it, and began to sport. But Visakha lifted up her clothes by degrees as she went into the water, and by degrees let them down again as she came out of the water, so circumspect was she in her behaviour. After their bath, when the girls had assembled at a certain spot, they first partook of food themselves, and then gave to their attendants to eat; but Visakha first of all gave food to the persons in attendance, and then herself began to eat. When the girls had finished their eating and drinking and had enjoyed the charm of the park, they went away. As there was water to be waded through on the road, the gitls took off their boots and walked through it, but Visakha kept her boots on. They went a little farther and came to a wood. Into this Amza wood she entered, keeping her parasol up, though the others had discarded theirs. Presently a wind arose together with rain, and the other girls took shelter in a temple, but Visakha remained in the open air, The Brahman, who had followed her, and had noted her characteristics and her behaviour, marvelled greatly and began to question her, saying— “QO maiden, whose daughter are you?” “Tam Balamitra’s daughter.” “O maiden, be not angry if I ask you a few questions.”</p>
+<p>She smiled at first, and then said, “ O uncle, why should lbe angry? Please to ask them.” “While these girls, as they went, were all running, skipping, rolling, turning round, singing, and doing other undignified things, you wended your way slowly, decorously, and in a seemly manner, reaching the park together with them.”</p>
+<p>Visakha replied, “All girls are a merchandise which their parents vend. If in leaping or rolling I were to break an arm or a leg, who then would woo me? I should certainly have to be kept by my parents as long as I lived.” “Good, O maiden; I understand.” He said to her next, “ These girls took off their clothes at a certain place, and went into the water and sported in it unclothed, but you lifted up your clothes by degrees as you went deeper into the water.” “Q uncle, it is necessary that women should be shamefaced and shy, and so it would not be well that any one should look upon me unclothed.” “O maiden, who would see you there ?”. “O uncle, you would have seen me there yourself.” “Good, O maiden; that also I comprehend.”</p>
+<p>He said to her further, “These girls first took food themselves and then gave to the persons in attendance; but you first gave food to the persons in attendance, and then took your own.” “O uncle, that was for this reason: we, reaping the fruits of our merits, constantly have feast-days; but they, reaping the fruits of their trouble, very seldom obtain great things.” “ Good, O maiden; I comprehend this also.” He asked her, moreover, “ While all the world wears boots on dry land, why did you keep yours on in the water?” “Quncle, the world is foolish. It is precisely when one is in water that one should wear boots.” “For what reason ?” “On dry land one can see tree-stems, thorns, stones, prickles, fragments of fish-scales or shells of reptiles, but in the water none of these things can be seen. Therefore we ought to wear boots in the water and not upon dry land.”</p>
+<p>“Good, O maiden; this also I understand.” Then he asked her this question: “These girls kept their parasols up in the sun; you kept yours up in the wood under the shade of the trees. What was the meaning of that?” “O uncle, the world is foolish. It is precisely when in a wood that one must keep a parasol up.” “ For what reason?” “ Because a wood is always full of birds and monkeys. The birds let fall their droppings and pieces of bones, and the monkeys their muck and scraps of the fruit they eat. Besides, as they are of a wild nature, they go springing from bough to bough, and bits of wood come falling down. When one is in the open this does not happen, or, if it takes place, itis butseldom. Therefore a parasol must be kept open in a wood; in the open it is not necessary to do so.”</p>
+<p>“Good, O maiden; this also I comprehend.” Presently he said, “ These girls took refuge in a temple when the wind arose with rain, but you remained in the open air.” “O uncle, one certainly ought to remain in the open air and not take refuge in a temple.” “O maiden, what is the reason for that?”</p>
+<p>“QO uncle, such empty temples are never free from orphans, bastards, and sharpers. If one of them were to touch me on a limb or joint as I entered such a temple, would not that be unpleasant to my parents? Moreover, it is better to lose one’s life in the open than to enter an empty temple.”</p>
+<p>Full of delight at the demeanour of the maiden, the Brahman betook himself to the dwelling of the householder Balamitra and said, desiring to obtain the maiden, “May it be well! May it be good!” The people of the house said, “O Brahman, it is not yet the time for asking ; but what do you ask for?” “Task for your “daughter.” “ On whose behalf?”</p>
+<p>“ On behalf of the son, Visikha by name, of Mrgadhara, the first minister of Sravasti.”</p>
+<p>They replied, “It is true that we and he are of the same caste, but his country lies too far away.”</p>
+<p>The Brahman said, “It is precisely in a far-away country that a man should choose a husband for his daughter.”</p>
+<p>“ How so?” “Jf she is married in the neighbourhood, joy increases when news comes that she is prosperous; but if a misfortune occurs, a man’s property may be brought to nought, he being exhausted by gifts, sacrifices, and tokens of reverence.”</p>
+<p>They said, “This being so, we will give our daughter.”</p>
+<p>Thereupon the Brahman, having uttered a wish for a happy result, returned to Sravasti, and there, after recovering from the fatigue of the journey, went to see the minister, Mrgadhara, and described to him the maiden’s youth, beauty, and intelligence, as well as her demeanour and manner of eating. Then he said, “With great toil have J wandered through many lands and cities, and with much trouble have I found her. Now go and fetch her.”</p>
+<p>The first minister, Mrgadhara, took note of the day and hour, and found that the stars were propitious. Then he set forth and fetched away Visakha with great pomp as his son’s spouse. The mother gave her daughter, when she was leaving for her husband’s land, the following counsel: “© daughter, always honour the sun and the moon, pay attention to the fire, wipe dirt off the mirror, and wear white clothes. You shall take but not give. You shall keep your word. When you rise up, you shall yield your place to none. You shall partake of savoury food. You shall sleep tranquilly. You shall apply a ladder.” When Mrgadhara heard this, he thought that the girl had received a quite wrong piece of advice, and that he must dissuade her from following it and give her proper directions. The loving mother, with troubled heart and eyes full of tears, embraced her daughter, and said with sorrowful voice, “ O daughter, this is the last time that I shall see you.” Visakha replied by way of admonition, “O mother, were you born here? Is not the maiden rather born in the house of her relatives? Is that house yourhome? Is it not rather this one here? Although I was born here, I shall live there. As that which unites undoubtedly underlies separation, be pleased not to wail but rather to keep silence.” After that Mrgadhara went his way. Vigikha and her husband with the attendants from her house went on board a ship. Soon afterwards a mare which had thrown a foal was to be brought on board the ship. As it felt that its foal would be restless on land, it resisted, and could not be got on board. This gave rise to much noise. When Vigakha heard it’ she asked what was the cause, Being told how it arose, she gave directions that the foal should be brought on board first, in which case the mare would follow of its own accord. Her orders were obeyed, and the mare went on board. Mrgadhara asked the men why they had come so late. “ Because the mare would not come on board.” “Then how was it induced to come?” “It did so after the Champa maiden had teld us how to manage, and we had embarked the foal before the mare,” “The Champa maiden is wise.”</p>
+<p>On their way, the travellers had on one occasion chosen their quarters for the night, and Mrgadhara’s tent was pitched under the projecting part of a hill) When Vigakha saw it she asked to whom it belonged, “To Mrga-. said. “Why should it be moved?” ‘ Because,” she replied, “if the projecting part of the hill were to fall while he was asleep, he would certainly be crushed to death. Then I should all my life be exposed to the annoyance of having people say that my husband married a wife, whose father-in-law died on the way before she entered his house.”</p>
+<p>After the bed had been moved away the projecting mass of the hill fell down. A great crowd came running together, full of anxiety lest the householder should have been crushed. But he exclaimed, “Honoured sirs, here am I; be not afraid, but look after my bed.” “It has been removed,” was the reply. “Who did that?” he asked. «Visakha,” they replied. He said, “ The Champa maiden is wise.”</p>
+<p>Later on, when they had taken up their quarters in an old park, and Mrgadhara’s couch had been preparéd in an empty temple, Visikha saw it and asked whose it was. “That is the master’s couch,” was the reply. “Move it away,” she said. “Why so?” “Because,” she replied, “if the temple were to fall down he would be crushed to death, and trouble would come upon me.”</p>
+<p>After the couch had been removed the temple fell down, and people came running up, and so forth as before. By and by they reached Srivasti, and after they had recovered from the fatigues of the journey and presented ornaments to friends, relatives, and connections, Visakha began to attend to the domestic affairs of the family. As Mrgadhar a’s daughters-in-law took it in turns to look after the food for the ‘household, Visaikha received instructions to provide it on the seventh day. As the time drew near for her turn to come, she daily rolled into pellets and desiccated what remained over of the perfumes used by her husband and his parents. Of the powder which she thus each day obtained she took some out of the box; the rest she mixed with oil and divided it into equal portions. When her turn came next day, she took care that spirituous liquors were prepared, and she renewed the freshness of her own and her husband’s faded garlands. When the morning came, she bestowed upon the labourers oranges, perfumes, flowers, and meat and drink. They were greatly pleased, and thought that, after a long time, the householder’s old wife had looked after them. And in the course of the day they did a double amount of work. When Mreadhara inspected the work towards evening and saw that much had been done, he asked if additional day-labourers had been employed. Being told that this was not the case, he asked what the reason was that a double amount of work had been accomplished. The reply was, “O master, as is the food so is the labour.” “What is the meaning of that?” he asked. Whereupon a full account was given to him of how everything had come to pass. Mrgadhara’s sons spoke about this to their wives, who said, “If we, like Visalkha, were to steal things from the house and thereby give pleasure to the day-labourers, the master and the labourers would be pleased with us too.” Whereupon Mreadhara said to Vigakha, “O daughter, in what manner did you prepare the food?” She told him all about it. Mrgadhara was much pleased, asked her to manage the affairs of the household, and ordered all the people of the house to perform, according to Visakha’s wishes, whatsoever tasks she might allot to them. She thus became the mistress of the house, and as she was excellent in her behaviour and in her whole nature, all the people of the house rejoiced. At another time it happened that some geese from Uttarakurudvipa flew over the house, carrying rice which had grown without any ploughing or sowing having taken place. The geese in Rajagrha saw them and cackled, and they in their turn cackled, not being able to subdue the force of instinct, so that some of the ears of rice fell on the roofs of Rajagrha. The king distributed them among the ministers, and Mrgadhara gave his share to Vigakhi. She placed them in a box and afterwards handed them over to the husbandmen. They were greatly pleased, and prepared asmall field for them. And after it had been sowed with their seed at the fitting time and the deity had sent down rain, there grew up splendid rice, answering to the seed. Next year, moreover, they had a very abundant harvest, and in the following year a still more abundant one. Consequently all the granaries were filled with the rice brought by the geese.</p>
+<p>When it came to pass that Prasenajit, the king of Kogala, was attacked by an illness, and all the physicians were summoned and consulted, they gave it as their opinion that if some of the rice brought by the geese could be found, and soup were to be made of it, and the king were to partake thereof, in that case he would recover. So the king called the ministers together, and asked them what they had done with the ears of rice which the geese had brought, and which he had given to them. Some of them said, “ O king, we gave them to the temple;” and others, “ We threw them into the fire;” or others, “We fastened them up in the vestibule.” But Mrgadhara said, “T gave them to Visikha. I will inquire what she has done with them.” When he asked Visakha she replied, “O master, does some one wish to partake of the geese-brought rice ?”</p>
+<p>“ As the king is ill, the doctors have prescribed for him the rice which the geese brought hither.”</p>
+<p>Then Visakha filled a golden vase with the geese-brought rice and sent it to the king. The king ate thereof and recovered.</p>
+<p>On another occasion some country folks came bringing a mare and her foal. As they could not tell which was the mare and which the foal, the king ordered the ministers to examine them closely, and to report to him on the matter. The ministers examined them both for a whole day, became weary, and arrived at no conclusion after all. When Mrgadhara went home in the evening, Visakha touched his feet and said, “O master, wherefore do ye return so late?” He told her everything that had occurred. Then Visakha said, “O master, what is there to investigate in that ? Fodder should be laid before them in equal parts. The foal, after rapidly eating up its own share, will begin to devour its mother’s also; but the mother, without eating, will hold up her head like this. That is the proper test.” Mreadhara told this to the ministers, who applied the test according to these instructions, and after daybreak they reported to the king, “This is the mother, O king, and that is the foal.’ The king asked how they knew that.</p>
+<p>“O king, the case is so and so.” “How was it you did not know that yesterday ?”</p>
+<p>“O king, how could we know it? Visakha has instructed us since.”</p>
+<p>Said the king, “The Champa maiden is wise.”</p>
+<p>It happened that a man who was bathing had left his boots on the bank. Another man came up, tied the boots round his head, and began to bathe likewise. When the first man had done bathing and came out of the water, he missed the boots. The other man said, “Hey, man, what are you looking for ?”</p>
+<p>“My boots.”</p>
+<p>“Where are your boots? When you have boots, you should tie them round your head, as I do, before going into the water.”</p>
+<p>As a dispute arose between the two men as to whom the boots belonged to, they both had recourse to the king. The king told the ministers to investigate the case thoroughly, and to give the boots to the proper owner. The ministers began to investigate the case, and examined first the one man and then the other. Each of the men affirmed that he was the owner. While these assertions were being made, the day came to an end, and in the evening the ministers returned home wearied out, without having brought the matter to a satisfactory conclusion. Visakha questioned Mrgadhara, and he told her all about it, whereupon she said, “O master, what is there to investigate? Say to one of them, ‘Take one of the luvots, and to the other man, ‘Take the other boot? The real owner will say in that case, ‘Why should my two boots be separated?’ Tut the other, the man to whom they do not really belong, will say, ‘What good do I gain by this if I only get one boot?’ That is the proper test to apply.” Mrgadhara went and told this to the ministers, and so forth, as is written above, down to the words, “The king said, ‘The Champa maiden is wise.’” It happened that some merchants brought a stem of sandal-wood to the king as a present, but no one knew which was the wpper end of it and which the lower. So the king ordered his ministers to settle the question. They spent a whole day in examining the stem, but they could make nothing of it. Inthe evening they returned to their homes. Mrgadhara again told Visikh&amp; all about the matter, and she said, “OQ master, what is there to investigate? Place the stem in water. The root end will then sink, but the upper end will float upwards, That is the proper test.” Mreadhara communicated this to the ministers, and so forth, as is written above, down to the words, “The king said, ‘The Champa maiden is wise.’” There was a householder in a hill-village who, after he had married in his own rank, remained without either son or daughter. As he longed earnestly for a child, he took unto himself a concubine. Thereupon his wife, who was of a jealous disposition, had recourse to a spell for the purpose of rendering that woman barren. Dut as that woman was quite pure, she became with child, and at the end of nine months bare a son. Then she reflected thus: “ As the worst of all enmities is the enmity between a wife and a concubine, and the stepmother will be sure to seek for a means of killing the child, what ought my husband, what ought I to do? As I shall not be able to keep it alive, I had better give it to her.”</p>
+<p>After taking counsel with her husband, who agreed with her in the matter, she said to the wife, “O sister, I give you my son; take him.” The wife thought, “As she who has a son ranks as the mistress of the house, I will bring him up.” After she had taken charge of the boy the father died. A dispute arose between the two women as to the possession of the house, each of them asserting that it belonged to her. They had recourse to the king. He ordered his ministers to go to the house and to make inquiries as to the ownership of the son. They investigated the matter, but the day came to an end before they had brought it to a satisfactory conclusion. In the evening they returned totheir homes. Visakha again questioned Mreadhara, who told her everything. Visakha said, “ What need is there of investigation? Speak to the two women thus: ‘As we do not know to which of you two the boy belongs, let her who is the strongest take the boy.’ When each of them has taken hold of one of the boy’s hands, and he begins to cry out on account of the pain, the real mother will let go, being full of compassion for him, and knowing that if her child remains alive she will be able to see it again; but the other, who has no compassion for him, will not let go. Then beat her with a switch, and she will thereupon confess the truth as to the whole matter. That is the proper test.” Mrgadhara told this to the ministers, and so forth, as is written above, down to the words, “ The king said, ‘ The Champa maiden is wise.’ ” After a time Mrgadhara fell ill. One day the physician gave him a remedy and he obtained relief. The next day the physician gave him something which was not a remedy, and he was the worse for it. Visakha thought, “Why does the minister find relief one day and on the next day feel worse?” So she examined the remedy which brought relief, and employed it again. Then she closed the door to the physicians and treated the patient herself. Whereupon he recovered. Mrgadhara considered why it was that he had felt better one day and worse the next, and that now that no physician came he had recovered, so he asked Visikha, and so forth as before. Prasenajit, king of Koégala, had an overseer of elephants named S:ivardhana. The king reprimanded him one day. When Visikha heard of that “she said to Mrgadhara, “O master, it is right that Srivardhana should be pardoned.” He replied, “ O “daughter, do you bring about the pardon.” Thereupon she said to the king, “O king, Srivardhana has been guilty of an error. Be pleased to forgive him. The king forgave him.</p>
+<p>“Q king, if you forgive him, be pleased to restore him his s position.</p>
+<p>The king did so. Srivardhana knew that he had Visikha to thank for his pardon, and he resolved to make a return for that.</p>
+<p>At another time Mrgadhara was attacked by a disease of the private parts, and he was ashamed to let Visakha treat him for it. She said to herself, “Wherefore is the master ashamed? May not a daughter nurse her father? Still he is ashamed.” Then she thought that, as he would not let himself be nursed by her, he must take to himself a wife. So she betook herself to Srivardhana’s house, and there, after a greeting, took a seat. Srivardhana, who had one daughter, bade her touch Visakha’s feet, but Visakha said, “Rather ought I to touch your feet.” And she added thereto, “May it be well! may it be well!” Thereupon Srivardhana inquired what it was she asked for.</p>
+<p>“On behalf of whom 2?”</p>
+<p>“ Of my father-in-law.”</p>
+<p>He said nothing in reply.</p>
+<p>Srivardhana’s wife asked what there was to prevent her being given to him.</p>
+<p>“O good wife, as we owe a debt of gratitude to Visakha, let her be given.”</p>
+<p>“Such being the case, we will give her.”</p>
+<p>Thereupon Mrgadhara, with great pomp, took her to himself as his wife. After which she, and not Visakha, nursed him.</p>
+<p>Mrgadhara once said to Visakha, “Answer, O daughter.” She said, “O master, have I done anything wrong ?”</p>
+<p>“OQ daughter, have you not utterly neglected to obey the directions which your mother gave you ?”</p>
+<p>“O master, I have obeyed them all. Inasmuch as the words, ‘Honour the sun and the moon,’ signify that the father-in-law and the mother-in-law must be considered by the daughter-in-law as the sun and the moon, therefore have I testified my respect for those relatives. Inasmuch as the words, ‘Pay attention to the fire,’ signify that the husband ought to be valued by the wife like fire, impossible to be too well cared for and fostered, therefore have I taken care of my husband as one would of the fire. Inasmuch as the words, ‘Wipe the mirror clean,’ signify that the house ought to be swept and cleansed like a: mirror, therefore have I cleansed the house every day. The words, ‘ Wear white clothes,’ signify that when one is engaged in housework one wears other clothes, but must put on white clothes for a sacrifice or when about to pass into the husband’s presence ; to all this I have paid attention. The words, ‘You shall take but not give,’ signify that one should never say a bad word to any one, In this matter also I have followed my instructions. The words, ‘Take heed to your speech,’ signify that no secret ought to be divulged. To this also I have adhered. The words, ‘When you stand up, yield not your place to any other person,’ amount to this: ‘As you are a becoming daughter-in-law, you must sit in a special place. And I have sat apart. The words, ‘Eat savoury meats,’ mean that one should eat when one has become very hungry. Ihave never taken any food until after giving theirs to the household. The words, ‘You shall sleep softly,’ mean that at night, after all the household work is finished and all implements put away, as there is no need of staying up, one should sleep. I have acted accordingly, always reflecting that this thing was well done and that thing badly. The words, ‘You shall apply a ladder, have this meaning. Like as one who, having in an earlier state followed the path of the ten virtuous works, has arrived among the gods, so must you, born here in the human world, attain to that by deeds, bestowing gifts, gaining merits, and avoiding sins. This treasure-ladder is like unto a staircase to heaven. All this also have I followed as well as I could.” “ Excellent, Vigakha, excellent! Your mother is a wise mother; and as you have guessed the meaning of what your mother said enigmatically, you are still wiser than she.” Then Mregadhara thought, “If Bhagavant allows it, I will call Vigakha my mother.” Going to Bhagavant, he touched his feet and gaid, “O worthy of reverence, is it allowable for a man to call his daughter-in-law his mother?” Bhagavant replied, “If she has five qualities. If she is a nurse to the sick, if she lives in wedlock as a decorous wife, if she protects living creatures, if she is a good guardian of property, and if she has inherited wisdom—in that case she may be called mother.”</p>
+<p>Thereupon Mrvadhara went to King Prasenajit of Kogala and asked for leave to call Visaékha his mother. The king said, “ As Visakha has taken care of me also, I will, after consulting my grandmother, call her my sister.” So he asked his grandmother, and she said that he might justly call Visakha by that name. King Aranemi Brahmadatta had become attached to the daughter of a servant-maid, and that attachment had resulted in the birth of a son, to whom the name of Balamitra was given. Balamitra was banished from the country by his grandfather on account of an offence, and he went to Champa. As Visakha was his daughter, she might well be called Prasenajit’s sister. The king gave orders that Visakha should be set upon an elephant, and that public proclamation should be made that she, Visakha, was Mreadhara’s mother and King Prasenajit’s sister. In what had been a park she built a monastery, and made it over to the community of Bhikshus of the four parts of the world. Accordingly it is stated by the Sthaviras in the Siitras that the Buddha Bhagavant abode at Sravasti in the palace of Mrgadhara’s mother Vigsakha, in what had been the park (Pirvarama).* At another time Visakha produced thirty-two eggs. When Mreadhara heard of it, he sat for some time absorbed in meditation, resting his head upon his hand. He was inclined to throw away this mass produced by the fairest in the land. But Visakha said, “O master, throw them not away, but ask Bhagavant.” He did so, and Bhagavant said that they were not to be thrown away, but that thirty-two cages were to be made and filled with cotton, and that an ege was to be placed in each of the cages, and was to be daily stroked three times with the hand, and that on the seventh day thirty-two sons would come to light. When Visakha had done all this, thirty-two boys made their appearance on the seventh day. All of them, when they grew up, were sturdy, very strong, and overcomers of strength. One day when they had gone out ‘to drive in their<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">2</a></sup> chariot aid were returning home, they came into collision with the chariot of the Purohita’s son, who had also driven out and was on his way back, so that the poles of the two carriages clashed. The Purohita’s son called out to them to make way, but they bade him do so himself. Then, as the Purohita’s son began to use abusive language, Visakhi’s sons seized the pole of his chariot and upset him on a heap of rubbish. When he had come to his father, with his robe drawn over his head, he said with tears, “ O father, thus have Vigakha’s sons treated me.”</p>
+<p>“© son, wherefore have they done so?”</p>
+<p>The son gave a full account of the matter. Then said his father, “O son, as this is so, we must contrive some means for making these men keep their mouths shut and not complain.” So he carefully sought for a pretext for calumniating them.</p>
+<p>After a time the hillmen rebelled against King Prasenajit, who sent a general against them, but he was beaten by the rebels and he turned back. After the king had in this way sent out the general seven times, and the general was always beaten and obliged to retire, the king determined to take the field himself with a fourfold army, Visakhi’s sons, as they came into the city, saw the king, and asked him whither he was going.</p>
+<p>“To subdue the hillmen.”</p>
+<p>“O king, stay here. We will go forth.”</p>
+<p>“Do so.”</p>
+<p>The king let them go forth with the fourfold army, and they overcame the hillmen, took from them hostages and tribute, and then came back. Then the Purohita said, “O king, as these men are of remarkably great strength, reflect that they will accomplish what ought to be done only at the king’s command.”</p>
+<p>As kings are afraid of being killed, the king took this to heart, and once more asked the Purohita what was to be done. The Purohita said, “What is to be done, O king? If these men desire it, they can deprive you of your regal power and exercise it themselves.” The king, greatly incensed, considered how, if that was going to be the case, he could put them to death. He wished to contrive a means of doing so, but was anxious that the secret should not be betrayed, and so he resolved to undertake the affair without asking any one about it.</p>
+<p>Having come to this conclusion, he determined to invite them to his palace and rid himself of them. He informed Visakha that her sons would eat with him on the following day. -Visakha thought, “As my sons are to eat to-morrow at their uncle’s, I will entertain Bhagavant and the clergy.”</p>
+<p>So she betook herself to Bhagavant and touched his feet. He gratified her with discourse regarding the doctrine. When Visakha&amp; rose from her seat, she invited Bhagavant and the clergy into her house.</p>
+<p>The king’s messenger invited her sons to come to the palace. Now the king had caused a strong poison to be put into the food. When they were stupefied thereby, he ordered their heads to be cut off.</p>
+<p>VIII. In olden times Janaka ruled as king in the land of Videha. He took unto himself a beautiful spouse, who bore him a son, to whom, as food and drink were abundant in the land, the name of Annapana [Food-Drink] was given. When he had grown up, he proved strong, resolute, and irascible. The queen became arrogant on account of</p>
+<p><em>Scan pages 176–193 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tibetan_Tales,_Derived_From_Indian_Sources:_Tra.../nid=3071852">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p176-1">
+<p>Kah-gyur, i. 71*-So*, Cf. Benfey, Ausland, 1859, p. 487, “ Die kluge Dirne;” Spence Hardy, Manual of Buddhism, pp. 220-227, 364.—S.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>See Spence Hardy, Manual, p. 227.—S.&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="prince-fivaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. PRINCE FIVAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. PRINCE FIVAKA
+</div>
+</div>
+</a>
+<a href="mahaushadha-and-visakha.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. MAHAUSHADHA AND VISAKHA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. MAHAUSHADHA AND VISAKHA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

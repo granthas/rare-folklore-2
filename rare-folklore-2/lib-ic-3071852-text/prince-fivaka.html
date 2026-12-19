@@ -1,0 +1,823 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-folklore-2/rare-folklore-2/lib-ic-3071852-text/prince-fivaka.html">
+<link rel="prev" href="sudhana-avadana.html">
+<link rel="next" href="visakha.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ff2975f781"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. PRINCE FIVAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-prince-fivaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. PRINCE FIVAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tibetan Tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trubners-oriental-series.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRUBNER’S ORIENTAL SERIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tibetan-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. TIBETAN TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kusa-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KUSA JATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adarsamukha.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ADARSAMUKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-clever-thief.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CLEVER THIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sudhana-avadana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SUDHANA AVADANA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. PRINCE FIVAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="prince-fivaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. PRINCE FIVAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-prince-fivaka" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 PRINCE FIVAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaushadha-and-visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAHAUSHADHA AND VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahakasyapa-and-bhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAKASYAPA AND BHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="utpalavarna.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. UTPALAVARNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krisa-gautami.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KRISA GAUTAMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="susroni.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SUSRONI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-over-reached-actors.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE OVER-REACHED ACTORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dumb-cripple.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DUMB CRIPPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rshyasringa.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RSHYASRINGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VISVANTARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fulfilled-prophecy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE FULFILLED PROPHECY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE TWO BROTHERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-punishment-of-avarice.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE PUNISHMENT OF AVARICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magicians-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE MAGICIAN’S PUPIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-a-woman-requites-loved.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOW A WOMAN REQUITES LOVED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flight-of-the-beasts.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE FLIGHT OF THE BEASTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-lovers.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE FIVE LOVERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-virtuous-animals.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE VIRTUOUS ANIMALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grateful-animals-and-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE GRATEFUL ANIMALS AND THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tricked-elephants.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE TRICKED ELEPHANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wolf-and-the-sheep.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE WOLF AND THE SHEEP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oxen-as-witnesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. OXEN AS WITNESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stubborn-and-the-willing-oxen.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE STUBBORN AND THE WILLING OXEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ass-as-a-singer.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE ASS AS A SINGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-as-calumniator.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE JACKAL AS CALUMNIATOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-otters-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE TWO OTTERS AND THE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blue-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE BLUE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-hanged-by-the-ox.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE JACKAL HANGED BY THE OX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-guilty-dogs.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE GUILTY DOGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hypocritical-cat.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE HYPOCRITICAL CAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gazelle-and-the-hunter.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE GAZELLE AND THE HUNTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkevs-saved-from-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THE MONKEVS SAVED FROM DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incredulity-punished.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. INCREDULITY PUNISHED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wise-and-the-foolish-monkey.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE WISE AND THE FOOLISH MONKEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crow-with-the-golden-cap.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE CROW WITH THE GOLDEN CAP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revengeful-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE REVENGEFUL CROW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-united-pheasants.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE UNITED PHEASANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-tales-about-artists.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THREE TALES ABOUT ARTISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-prince-fivaka" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 PRINCE FIVAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-prince-fivaka">Chapter 6: PRINCE FIVAKA<a class="headerlink" href="#chapter-6-prince-fivaka" title="Permanent link">&para;</a></h1>
+<h2 id="61-prince-fivaka">6.1 PRINCE FIVAKA<a class="headerlink" href="#61-prince-fivaka" title="Permanent link">&para;</a></h2>
+<p>In Videha, in a vast, rich, prosperous, fruitful, and populous land, reigned King Virtidhaka. He had five hundred ministers, with Sakala at their head, and through his chief minister Sakala he ruled in accordance with the law, and transacted business according to justice. For this reason all men looked up to Sakala. After Sakala had taken to himself a wife of his own degree, and had lived with her, there was born unto him a son, to whom, on the twenty-first day after his birth, the name of Gopala was given, After he had again lived with his wife, another son was born to him, to whom he gave the name of Simha.</p>
+<p>When these two sons were grown up, it was with them just as it had been with their father, who from the very first surpassed all the other ministers in courage and superiority in the five arts. Now these ministers could not endure this. So they took counsel together, and betook themselves to the king, and asked him, when an opportunity presented itself, who really was king. The king replied, “Ffonoured sirs, what is the meaning of such a question ? Iam the king. Who else could there be?” They said, “Q king, Sakala is king, not you. If he could manage it, he would deprive you of the regal power, set the diadem om his own head, and seize the regal power for himself.” But the king saw quite clearly that they were hostile to Sakala because he was superior to them all<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">1</a></sup></p>
+<p>On another occasion, the king was sitting surrounded by the band of ministers, while the first minister, Sakala, was detained in the king’s palace, surrounded by eight thousand plaintiffs and defendants, so that the king’s palace was quite full, But when the public business was brought to an end and the crowd had gone away, the palace was left quite empty. The king asked if all the crowd had left the palace. The ministers, trusting that they had found an opportunity, replied, “O king, what you wished to hear is evidently this: If Sakala could bring it about, he would deprive you of the sovereignty, set the diadem upon his own head, and seize the regal power for himself.” As kings, like crows, live in fear of death, he thought that what they said was doubtless true, and he began to find fault with Sakala. As every one finds in the world friends, foes, and indifferent persons, Sakala’s attention began to be called to the fact that the king wanted to get up a quarrel with him, and that he must therefore take some precautions. After pondering over the matter, he considered whither he should betake himself. If he were to go to Sravasti, he would be in the same danger there, as that also was under regal power. Just the same would be the case if he were to go to Varanasi, to Rajagrha, or to Champa Only in Vaisali did the people rule. There, if ten men were contented, twenty were discontented. He had better betake himself thither. So he sent a messenger to the Lid¢havis! of Vaigali to ask if he might take up his abode under the shelter of their power. They replied with all respect that he might come to Vaisali, and would be welcome there. Thereupon the first minister, Sakala, called his kinsmen_ together, and said to them, “ Honoured sirs, I am about fo move to Vaisali. Let those among you who are contented here remain here; but be who is not so, let him get ready and go with me.” He also ordered the herdsmen to drive the oxen and buffaloes to Vaisali, and told his servants to get themselves ready for the journey thither.</p>
+<p>After having thus incited many men to get ready, he went to the king, touched his two feet, and said, “O king, as I have a little business to see to, allow me to go to the park.” The king gave his consent. When Sakala had caused the park to be ransacked, he filled his waggons with treasures, which he covered over with food and liquor, and set off.</p>
+<p>When the ministers heard that Sakala had absconded, they came in haste to the king and reported his flight. The king ordered them to recall him. They equipped a fourfold army, overtook him, and ordered him to turn back in compliance with the king’s commands. He replied, “ Honoured sirs, ye have long been considering. whether I should die or take to flight. As the latter has now come to pass without much difficulty, think no more of it. J have escaped.”</p>
+<p>They shot some arrows in order to satisfy the king’s expectations. Then they turned back and informed the king that Sakala had escaped. The king was displeased thereat and kept silence.</p>
+<p>At that time there were three districts in Vaigali. In the first district were 7000 houses! with golden towers, in the middle district were 14,000 houses with silver towers, and in the last district were 21,000 houses with copper towers. In these lived the upper, the middle, and the lower classes, according to their position. The people of Vaisali had made a law that a daughter born in the first district could marry only in the first district, not in the second or third; that one born in the middle district could’ marry only in the first and second; but that one born in the last district could marry in any one of the three; moreover, that no marriage was to be contracted outside Vaisalt, and that a woman recognised as a pearl<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">2</a></sup> among women should not be married to any one, but should appertain to the people for common enjoyment. As Sakala was a man of position, he was allotted a house in the first district. When he began to live there, he could not be induced, although invited, to appear in the assembly of the people. The Lidchavis asked him why he did not appear. He replied, “As harm might come tome from the assembly, therefore I do not go to it.” The inhabitants of Vaisali encouraged him to attend, saying that no harm could come to him. He then went to the assembly, but he never expressed any opinion. They invited him to do so. But he explained that he never did so, because if he did some evil might come upon him. They declared that he ought to do so, and that doing so would bring him into no trouble. So when he afterwards appeared in the public assembly, he expressed his opinion along with the rest.</p>
+<p>Up to that time, the Lid¢havis of Vaisali, whenever they sent a missive to any one, wrote it in a rude style. But after Sakala had given his advice they framed their missives in a friendly tone. They who received such friendly missives talked them over among themselves, and tried to find out the reason for this friendliness. Then some of them explained that it was since Sakala, the first minister of Virtdhaka, king of Videha, came to VaiSalI and toolk part in the councils, that letters of this kind, full of friendliness, had been issued.</p>
+<p>After Sakala had arranged marriages for his two sons, Gopila and Sitha, there was born unto Simha a daughter, to whom the name of Visavi was given at her birth-feast. When the seers had inspected her, they declared that she would bear a son who would take his father’s life, set the diadem on his own head, and seize the sovereignty for himself. After Sitha had again lived with his wife, a daughter was born to him, whose birth also was celebrated in the most festive manner, and to whom the name of Upavasavi was given. Her also the seers inspected, and they declared that she would bring into the</p>
+<p>Now it came to pass that Gopala, who was fierce and of great strength, ravaged the parks of the Lié¢havis of Vaisali. The park-keepers tried to prevent him from doing so, pointing out to him that the Lidc¢havis were fierce and of great power. As the keepers gained nothing thereby, they betook themselves to his father and besought him to restrain his son. Sakala sent for him, and made him aware of the danger which threatened him on the part of the Li¢é¢havis. He replied, “ Father, they have parks; we have none.” Sakala said that he would ask the popular assembly fora park. He did so,and the assembly granted them an old park. Inthe park there was an ancient Sala tree, out of which the one made an image of Bhagavant, and the other consecrated the same. The Sthavirasin the Sitras also say that the Buddha Bhagavant went out from Vaisali into the Sala forest of Gopala and Simha.</p>
+<p>When Gopala had committed a thousand misdeeds, and the Liééhavis had blamed and -reproved him and called him to account, Sakala sent for him, and commanded him, in order not to irritate the people, to retire to a certain hill district, and there to practise agriculture on his own lands. The son obeyed his father’s commands.</p>
+<p>Afterwards, when the commander of Vaisali died, the first minister, Sakala, was elected commander. After he lad held this post for a short time, he also died. The people of Vaisali met together, and held counsel as to whom they should appoint commander. Then some of them said, “As the excellent minister, Sakala, has admirably protected the people, let us elect his son.” Others said, “ His son Gopala is fierce and of great strength. If we appoint him as commander, discord will be sure to come upon the people. His younger brother, Simha, is good, accessible, and likely to render the people contented, If it so please the people, let us appoint him commander.” As all acauiesced in this, the assembly waited upon Sithha and offered him the post of commander. He answered, “Gopaila is my elder brother; therefore appoint him.” They replied, “O Simha, is the post of commander hereditary in your family? If you are not inclined to take the post, we will appoint some one else commander.” He refiécted that it would not be well if the commandership were to pass to some other family from his own, so he decided that it would be better to accept it. Thereupon he was invested with the office in great state.</p>
+<p>Previously to this, when the inhabitants of Vaigali sent a missive, they used to write, “Thus say the people, with Sakala at their head.” A little after this a missive arrived at the place where Gopala was practising agriculture on his lands.) When Gopala had opened it and perused it, he asked if his father was dead, seeing that the inhabitants of Vaisali had been in the habit of writing, “Thus say the people, with Sakala at their head,” but now there was written, “ Thus say the people, with Shhha at their head.” When he was told that his father was dead, he took offence, and went to Vaisali, and asked Sitha if it was right that he should have been made commander, although he himself, Gopala, was the elder brother. Sitha explained how the whole matter had come about. Full of displeasure against the Lidéhavis, Gopala determined, in consequence of this slight, to go to Rajagrha. So he sent a messenger to King Bimbisara to make known his desire to place himself under the king’s protection. The king sent back word that he would be welcome. So he went to Rajagrha, and King Bimbisara made him his first minister. Now after some time King Bimbisara’s chief wife died, and as he was sitting depressed, leaning his cheek upon his hand, Gopala asked him what was the cause of his grief. He replied that his chief wife was dead, and he could not but be unhappy. Gopala said, “O king, be not troubled in mind. My younger brother has two daughters, perfect in youth and beauty. They would be exactly suitable for you. One of them, according to predictions, will give birth to a son who will put his father to death. But the other will bring into the world a son possessing the most excellent characteristics. It will be well for you, O king, to have that maiden brought here, of whom it was predicted that she would bear a son with the most excellent characteristics.”</p>
+<p>Thereupon Gopala informed his brother Shtha that King Bimbisara’s chief wife was dead, and that he ought to send his daughter Upavasavi, as she would in that case become the king’s chief wife. Siiha wrote to him in reply, “ What this will come to I will not ask you. But you, who understand the measure of things, will know what ought to be done. As the people have made a law that no maiden of Vaisali may be given in marriage to an outsider, you must come yourself and wait in the park. I will go to the park with my daughter, and you can carry her off from there.” Thereupon Gopala took leave of the king, mounted his chariot, and set off for Vaisali, Having arrived there, he waited in the park. At that time one of. the gatekeepers of Vaisali had died and had been born again among the demons. He gave to the inhabitants of Vaisali the following instructions : “As I have been born again among the demons, confer on me the position of a Yaksha and hang a bell round my neck. Whenever any foe to the inhabitants of Vaisali appears, I will make the bell sound until he is arrested or has taken his departure.” So they caused a Yaksha statue to be prepared and hung a bell round its neck. Then they set it up in the gatehouse, provided with oblations and garlands, along with dance and song, and to the sound of musical instruments.</p>
+<p>Gopila sent word to Sittha to come to him, as he was waiting in the park. Taking the people of Vaisali into consideration, Simha went home and said to Upavasavi, “You are to be given to King Bimbisiira as his wife, so take your ornaments and go forth to the park.” When she began collecting her ornaments, Vasavi saw her and asked why she was doing that. “Tam going to be married.” “To whom ?” “To King Bimbisara.” Vasavi said this could not be done, seeing that she was the elder sister.. “Tn that case do you take the ornaments.” While they were still discoursing the bell began to sound. The inhabitants of Vaisali were in creat commotion, supposing that an enemy had come to Vaisali, Full of anxiety, Simha took with him his elder daughter, Vasavi, under the impression that she was Upaviisavi, and went hastily to the park. There Gopala, equally full of anxiety, received Vasavi into his chariot and drove away. The people of Vaisali set out in pursuit of him, overtook him, and began to fight with him. But as he was versed in the five arts of battle, he pierced five hundred Liééhavis to the heart, and said, “ Honoured sirs, as I have pierced five hundred of your number to the heart, but am ready to leave the rest of you alive, do ye now turn back.” “ No living being among us has been killed.” “Take off your armour.” When they had taken off their armour, five hundred of them fell to the ground and died. Thereupon the survivors thought that this man must be a Rakshasa, and they fled away full of terror. When they returned to Vaisili they began to take counsel together, and they said, “Honoured sirs, on this foe of ours we wil] let King Bimbisira’s sons take vengeance. Let us inscribe this on a tablet, place the tablet in a chest, seal up the chest, and put it away.” All of which they did. After a time Gopala arrived at Rajagrha and cried, “ Upavisavi, come forth.” She replied, “ Uncle, I am not Upavasavi, but Vasavi.” “Why did not you tell me so before?”</p>
+<p>She uttered no word in reply. Displeased and troubled, he went to the king, and the king, as soon as he saw him, said, “Have you come, Gopala? You are welcome.”</p>
+<p>«“T have come, O kine.”</p>
+<p>“ Have you brought Upavasavi along with you?”</p>
+<p>“OQ king! I have brought her and have not brought her.”</p>
+<p>“What does that mean?”</p>
+<p>“TJ have brought Vasavi, thinking that she was Upavasavi.”</p>
+<p>“Bring her here, that I may see her.”</p>
+<p>Now when Vasavi was brought, and the king saw her perfect youth and beauty, he was attracted by her to such an extent that he fell in love with her at first sight, and said, “Honoured one, a son who kills his father must do so merely for the sake of the sovereignty. Therefore, in case a son is born unto me, I will confer the diadem on him immediately after his birth.”</p>
+<p>Thereupon he took her as his wife. As she came from Videha, she received the name of Vaidehi. Now there lived in a hermitage a Rishi endowed with five kinds of insight. One day when the king had gone to the chase, a gazelle terrified by the shooting of arrows took refuge in the Rishi’s hermitage, and being seen there, was struck by the king’s arrow. The Rishi said in his wrath, “ Will you, O king of evil, kill the gazelle which had placed itself under my protection, when even beasts of prey respect my hermitage?”</p>
+<p>While the Rishi was calling the king to account with such words as these, the king’s troops came up and asked to whom these words were being addressed. The king said that they were levelled at him, and asked what ought to be the punishment for such a calling to account. The answer was that the proper punishment was that of death. “In that case,’ said the king, “I abandon the Rishi to it.” When the preparations were being made for putting the Rishi to death, he formulated a curse, desiring that he, wheresoever he should be born again, might take the king’s life, inasmuch as that king of evil had ordered him to be put to death without his having committed any fault or done any harm. Moreover, he reflected that as such kings keep very much out of the way, and are greatly watched over and guarded, he would scarcely be able to find a fit opportunity if he were born again anywhere else, and that he must therefore be brought into the world by this king’s chief wife. By means of this curse lie was brought into the world by Vasavi. '</p>
+<p>On the day of his conception a rain of blood fell. Vasavi was seized by a desire to cut flesh from the king's back and eat it. When she had told the king of this, he called the soothsayers together and consulted them about it. They decided that it was caused by the influence of a being which had entered into his wifes womb. The king sat absorbed in thought, meditating how he could satisfy her longing. Some sagacious persons advised him to have a cotton garment lined with raw meat, and to put it on, and then to offer the meat to his wife. Thereupon the king ordered a cotton garment to be lined with raw meat, and he put it on, and then offered Vasavi the meat. She thought that it was the kine’s own flesh, and so ate it, whereby she was freed from her longing. Afterwards a longing came upon her to drink of her husband’s blood, and she told this to the king. The king had the veins opened in five of his limbs, and gave her the blood to drink, whereby she was freed from her longing. When nine months had passed by, a fine, good-looking boy was born, and on the day of his birth there fell a rain of blood. The king called the soothsayers together and consulted them. They said, “O king, so far as we ‘can learn from the words of wisdom, this son will undoubtedly deprive his father of life, and then set the diadem on his own head and seize the sovereignty for himself.” The king thought, “As it could only be for the sake of the sovereignty that he would deprive me of life, he would surely not do so if I were myself to hand over the sovereignty to him.”</p>
+<p>At that time there lived in Vaigali a Licéhavi named Mahanaman. In his park there was an Amra grove, in which the park-watchers saw that a Kadali tree had suddenly grown up. As it immediately began to put forth blossoms, the watchers were greatly astonished, and they told Mahanaman. He sent for the soothsayers and consulted them. They decided that he ought to have the tree watched, for it would burst open at the end of seven days, and from within it a maiden would come forth. The householder Mahanaman, marvelling greatly at this decision, set careful watchers over the grove and kept count of the days. When seven days had elapsed, he caused the park to be cleared of all stones, gravel, and rubble, and to be sprinkled with sandal-water, very fragrant incense to be provided, many silken hangings to be set up, and flowers to be freely strewn around. Then he and his wife went out in great state to the park, surrounded by friends and acquaintances, to the sound of ‘song and all kinds of music. After he had there sported, rejoiced, and enjoyed himself, the stem of the Kadali tree burst, and there came into sight out of it a beautiful maiden, lovely to look upon, perfect in all parts of her body. Mahfniman handed her over to his good wife, who said, “My lord, be pleased to give her a name.” Mahanaman said, “As this girl has been obtained from the Amra grove, her name ought to be Amrapali. Mahanaman returned home and took charge of Amrapill. - She grew up, and there came to woo her, from the Krauncha land and the Sakya land and many other lands, many kings’ sous, ministers’.sons, merchants, traders, and caravan leaders. The householder Mahanaman reflected that those among them who did not obtain her would be offended, and that he had better ask the people for a legal decision. So when the people of Vaisali were gathered together he said, “Honourable Brahmans and householders, give ear! Having obtained a girl from iny park, Thave brought her up. As I am now thinking of giving her in marriage to some man of a family corresponding with my own, so let the people consider the matter.” The men of Vaisili replied, “O householder, the people long ago passed a law that a pearl of a woman was not to be given in marriage, but should be placed at the disposal of the people. Therefore you must bring forward the maiden, in order that we may see what she is like.”</p>
+<p>After a time he came into the assembly with her. When the perfection of her youth and beauty was seen, all the people opened their eyes wide with astonishment, and when they had critically examined her, some of them cried, “O householder, this is a pearl of a woman, and therefore she belongs to the enjoyients of the people, and must not be married to any one.”</p>
+<p>When Mahainaman had returned home in displeasure, and was sitting absorbed in thought, his cheek leaning upon his arm, Amrapali saw him, and asked why he was so dejected,</p>
+<p>“O daughter, you have been recognised as a pearl of a woman, and therefore you belong to the enjoyments of the people, so that my wishes will not be fulfilled.”</p>
+<p>“O father, are you dependent upon any one.”</p>
+<p>“O daughter, as the people formerly made a Jaw that she who is really a pearl of a woman shall belong to the enjoyments of the people, and as you have now been recognised as a pearl of a woman, I am powerless.”</p>
+<p>Then she said, “If the people will grant five wishes of mine, I will belong to their enjoyments. A house must be allotted to me in the first district. When a man has entered my house, no one else must be allowed the right of entry. Whoever enters must bring with him five hundred Karshapanas. At the time when houses are searched, my house must not be searched till seven days have elapsed. And no heed is to be taken of those who enter or leave my house.” Mahainaman laid Amrapali’s proposal before the people, and they agreed to it, saying.“ If she asks for a house in the first district, a house in the first district befits a pearl of a woman. If she asks that when one man has entered into her house, no other man should have the right of entry, that also is just; for as no wrath is so bad as wrath on account of a woman, in case one man entered in and another came in after him, assuredly one of them might killthe other. If she makes a stipulation that every one who comes in must bring with him five hundred Karshapanas, this likewise is reasonable; she doubtless requires the money for clothing and ornament. If she asks that her house shall not be searched till after seven days have elapsed, that also is reasonable; what danger can arise, whether the search takes place sooner or later? If she wishes no heed to be taken of the men who enter or leave her house, that again is just. As she is to be a courtesan, no man would enter her house if he knew that all who went in or came out would be watched.” So when the people had granted her five wishes, she became the property of the people for enjoyment. After a time! Amrapali sent for painters living in various regions, and ordered them to paint on her walls the portraits of the kings, ministers, capitalists, merchants, traders, and caravan leaders whom they had seen. When the painters had completed the portraits, Amrapali put on ornaments of various kinds and inspected the portraits one after the other, asking the while, “Honoured sirs,<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">3</a></sup><sup id="fnref:p153-2"><a class="footnote-ref" href="#fn:p153-2">4</a></sup><sup id="fnref:p153-3"><a class="footnote-ref" href="#fn:p153-3">5</a></sup><sup id="fnref:p153-4"><a class="footnote-ref" href="#fn:p153-4">6</a></sup> “That is Prasenajit, king of KoSala.” “ And this ?” “ Udajana, king of Vatsa.” « And that ?” « Sreni Bimbisara, king of Magadha.” In this way she went on asking, and the painters told her all the names. When she had looked at all the portraits, her eyes remained fixed on that of Bimbisira, and she began to reflect whether a man of such port and stature would devote himself to love with her.</p>
+<p>lt happened one day that King Bimbisaira of Magadha went out on the roof of his palace, and there, surrounded by his band of ministers, he indulged in light talk, asking them what courtesans they had seen. Gopila said, “O king, there are others besides, but in Vaisali there is one of exquisite youth and beauty, Amrapali by name. She is versed in the sixty-four arts of love, and deserves, O king, to be enjoyed by thee.” The king replied, “ If that be so, Gopila, I will betake myself to Vaisili and enjoy myself with her.” Gopala called his attention to the fact that danger might threaten him on the part of the Lié¢havis, who had long entertained hostile sentiments towards him. The king was of opinion that men who possessed manly hearts might always go anywhere.’ Gopila said, ‘“&lt;() king, if a man attaches importance to matters of small account, let him go.” The king mounted his chariot and betook himself with Gopala to Vaisalz.</p>
+<p>When they arrived there, Gopila remained in the park, but the king went to Amrapiili’s house. Then the bell began to sound. The Licchavis of Vaisil1 became greatly excited, thinking that as the bell had rung an enemy must have penctrated into the city. &lt;A great uproar arose, and King Dimbisara asked Amrapaili what it meant.</p>
+<p>“O king, the houses are being searched.”</p>
+<p>“On what account?”</p>
+<p>“On your aceuvunt, O king!”</p>
+<p>“QO king, be not troubled. As my house will not be searched till seven days have elapsed, you can go on enjoying yourself for seven days; therefore enjoy yourself. When seven days are over, you will know that it is time to go.” So he enjoyed himself with her, and she became with child by him. When she informed him of that, he gave her a robe and a ring, and said, “If it be a daughter, let her remain with you. But if it be a son, put on him this robe, press the seal of this ring on his neck, and send him to me.” After leaving Amrapali’s house, the king mounted his chariot and drove away with Gopala. .But the bell sounded. The Lidéhavis, under the impression that an enemy had appeared, gave orders that he should be searched for, and sent after him five hundred men armed with arrows and spears.1 When Gopala saw them, he asked the king whether he would do the fighting or conduct the chariot. The king replied, “I am weary, so I will conduct the chariot, but do you fight with them.” When Gopala began to enter into combat with them, the inhabitants of Vaisali recognised him, and said, “ Honoured sirs, this is a Rakshasa of a man, let us turn back.” So they returned to Vaisali, and passed a resolution that they would let the children of Bimbisira take vengeance on this foe of theirs. Now when nine months had gone by, Amrapili gave birth to a fine, good-looking boy. While he was a growing lad, he was playing one day with the sons of the Liééhavis of Vaisali, and they addressed him with scoffing words, saying, “Son of a female slave, born from among the many hundreds of thousands, who is your father?” He went in tears to his mother. She asked him why he wept,<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">7</a></sup> and he told her the whole story. She said to him, “If any one asks you that again, reply, ‘There is not one among you who has such a father as I have.’ If they inquire who he is, tell them that he is King Bimbisara.”</p>
+<p>So when the children were again at play, and they questioned him as before, he replied that there was no one among them who had such a father as he had. “Who is he?” they cried. When he had mentioned the name of King Bimbisara, they ill treated him all the more, because his father was their enemy. He told all this with tears to his mother, who reflected that the Li¢éhavis of Vaisali were very fierce and strong, and that they might find an opportunity of putting him to death. After thinking over all this, she found out that a number of merchants were travelling with goods to Rajagrha, so she said to them, “ You and your packages will be able to pass in without paying duty if they are sealed with the seal of this ring. Take the boy with you to the king’s palace, and place him, after stamping the seal of this ring on his neck, at the gate of Rajagrha.” The merchants promised to act in accordance with these instructions. Then she gave the boy a string of pearls, and said, “O son, betake yourself in the way of business to the king; lay the string of pearls at his feet and climb up to his breast. Should any one say, ‘This is a boy who knows no fear, ask whether a son has anything to fear from his father 2?” When the merchants had arrived at Rajagrha with the boy, they gave him a bath, stamped him with the seal, and took him to the gate of the palace. The boy made his way to where the king was, laid the string of pearls at the kine’s feet, and climbed up to his breast. The king said, “This boy seems to be without fear.” The boy replied, “Has a son anything to fear from his father ?”</p>
+<p>As the king had in this way given utterance to the words “without fear,” the boy was named Prince Abhaya {or fearless. ] King Bimbisara, who was always longing after strange women, used to mount his elephant and roam through the streets of the city, turning his eyes this way and that. There lived at that time in Rajagrha a very rich merchant, who told his wife one day that he was obliged to go into foreign parts with merchandise. After he had gone away, his wife, who fed delicately and dressed in fine raiment, was affected by desire. So when King Bimbisara came riding on his elephant near her house, she seated herself at the window and threw him a wreath of flowers. The king caught sight of her and called on her to come down, but she said, “O king, Jam afraid. It were better that you should come in here.” The king entered her house and took his pleasure therein; and as all things were propitious, she became with child. When she had made the king aware of this, he gave her a signet ring’ and a motley robe, and said to her, “Tf a son is born unto you, clothe him in this robe, stamp this seal on his neck, and send him to me. But if a girl is born unto you, she can remain with you.” Having thus spoken, he went his way. Now when the merchant had finished his business and had arrived in the neighbourhood of Rajagrha, he sent a messace to his wife saying, “ Rejoice, good wife! I have arrived here after finishing my business, and I shall return home on such and such a day.” Then she reflected that she had committed so great a fault, and she knew not what she was to do when her husband arrived. In her trouble she sent tidings thereof to the king. The king sent her back word that she should be of good cheer, for he would manage in such a way that her husband would not return home so soon. Accordingly he sent a messenger to the caravan leader, letting him know that such and such precious stones were required, and that he must not come back without bringing them. So the merchant was. obliged to make a long journey on account of those precious stones.</p>
+<p>When nine months had elapsed, the merchant’s wife gave birth to a fine, good-looking boy. As women, even without receiving instruction, are full of knowledge, she fed the babe on butter and honey, stamped the seal of the ring on his neck, wrapped him in the robe, laid him in a chest, and ordered her serving-maid to deposit the chest at the gate of the king’s palace, after having set lamps around it and lighted them, and then to keep watch till some one should take the child in.</p>
+<p>All this the maid did. When the king had come out on the roof of his palace, and was standing there with Prince Abhaya, he perceived the lamps at the door of his palace. So he ordered his servants to find out what was the meaning of there being lamps burning at the palace door. The servants brought back word that there was a chest there. The king ordered it to be fetched, but Prince Abhaya besought the king to give to him whatever should be found within the chest. The king acceded to his request. When the chest had been fetched and laid before the king, he gave orders that it should be opened. When it was opened a boy was seen inside it. The king asked if the child was alive or dead. He was told that it was alive. Then the king recognised the seal and the robe, and he made over the child to Prince Abhaya. The prince brought him up, and as the king had asked if he was alive, and as Prince Abhaya had looked after his maintenance, the boy received the name of Jivaka Kumiarabhanda. When Jivaka had grown up, he was sitting one day conversing with Abhaya. Abhaya said that it was incumbent on them to learn some craft, whereby they might<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">8</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">9</a></sup> gain their bread later on. For even before the birth of Ajatagatru it had been predicted that the sovereign power would appertain to him. When they two had considered this matter, a white-clad coachmaker, surrounded by a number of men clad in white, entered the king’s palace. When Prince Abhaya saw him, he asked the king’s people who that man was. They replied that he was a coachmaker..</p>
+<p>“ How much does he earn ?”</p>
+<p>“He earns his living.” ~</p>
+<p>Thereupon he thought that he too, after he had asked the king, would learn coachmaking. So he went to the king and told him that he wished to learn coachmaking. The king asked whether he desired to earn his bread in that way.</p>
+<p>“Father, kings’ sons are in the habit of learning all arts.”</p>
+<p>“In that case, O son, learn coachmaking.”</p>
+<p>So he began to study coachmaking. Jivaka also, having seen a white-clad physician, surrounded by several men clad in white, entering the king’s palace, asked who that was.</p>
+<p>“He is a physician,” was the reply. “What does he do?” “ He cures.” “What does he earn ?” “When he cures a patient he receives his fee; but if the patient dies, he receives nothing, for nothing is given.” Thereupon Jivaka resolved to study the healing art. He went to his father and said, “O king, allow me to study the healing art.” “O son, you are a king’s son. What do you want to do with the healing art ?” “O king, kings’ sons are in the habit of learning all arts.”, “Tn that case, O son, learn this art.” So Jivaka began to study the healing art.</p>
+<p>When he had studied it well, but had not as yet learnt how to open skulls, he had recourse to the king of physicians, Atreya in Takshasila, of whom he had heard that he understood the art of skull-opening. Going to the king, he told him that he was about to journey to Takshagila.</p>
+<p>“What for?”</p>
+<p>“ The king of physicians, Atreya, lives there, who understands the art of opening the skull. It is in order to learn that art that I wish to go there.”</p>
+<p>“Do you desire, O son, to make a living thereby ?” “QO king, a man must either not study the art of healing at all, or he must study it thoroughly.”</p>
+<p>“In that case, O son, go thither.”</p>
+<p>The king wrote a letter to King Pushkarasirin, saying, “My son is going to Atreya in order to study the healing art. Provide him with all things which he may require.”</p>
+<p>In the course of time Jivaka arrived at Takshasila, and Pushkarasarin, after reading the letter, handed him over to Atreya, to whom he gave orders to instruct in the healing art the prince who had come there on his account. When Atreya began to teach him, Jivaka mastered everything excellently at the slichtest intimation. Now Atreya was wont, when he visited a patient, to take a young Brahman along with him. One day he took Jivaka also, gave him directions to administer such and such remedies, and then went away. Jivaka thought, “In the present case the master has made a mistake. If the patient takes this medicine, he will die this very day. As the remedy which the master has prescribed is not good, I will contrive an expedient. So he left the house along with Atreya, and said when he came back again, “The doctor has told me not to give the medicine which he has prescribed, but such and such aremedy.” When the patient had been treated in this way, he became better, The next time Atreya visited the patient, after asking how he was getting on, he gave directions that the same medicine should be given to him on the following day.. Being asked whether he meant the medicine which he had prescribed first or that which he had afterwards ordered, he said, “ What did I prescribe first, and what afterwards?” He was told, “You prescribed the one when you were present here; about the other you gave orders to Jivaka.” He said to himself, “T made a mistake. Jivaka is endowed with great insight.” Then he said that the medicine which Jivaka had prescribed was tobe given.</p>
+<p>Atreya became well pleased with Jivaka, and took him along with him wherever he went. The Brahmans’ sons said, “O teacher, you are well pleased with him because he is a king’s son, and you bestow instruction upon him, but none upon us.” He replied, “That is not the case. Jivaka possesses great intelligence, and he is able to comprehend intuitively whatever I indicate to him.” They said, “O teacher, how do you know this?” He said to the Brahmans’ sons, “Go and ask the price of various commodities, you of such a one, you of such another.” And having so spoken he sent them off to the market. He also gave orders to Jivaka to ask the price of a certain article. The Brahmans’ sons did as they were bid. Jivaka did likewise. But then he said to himself, “Suppose the master asks the prices of other wares, what shall I be able to reply? I will make myself acquainted with the prices of other commodities as well.” When they had all returned to their teacher, they rendered an account of those things which they had been ordered to do. Then Atreya began to ask the price of articles which he had not mentioned, saying, “O Brahman’s son, what does this or that commodity cost?” He whom he questioned replied that he did not know, In like manner did the others make reply when he questioned them. But Jivaka, when he was asked, told him the price of every kind of goods.</p>
+<p>“© Brahmans’ sons,” said Atreya, “have ye heard?” “We have heard,”</p>
+<p>“Behold, this is the reason why I said that Jivaka, as he is possessed of remarkable insight, intuitively comprehends any matter on a slight intimation being given to him. I will give you yet another proof of this.”</p>
+<p>Then he said to his pupils, “Go to the pine-hill, and fetch from it that which is no remedy.” They went thither, and each of them brought away that which he thought was no remedy. But Jivaka reflected that there is scarcely anything which is not a remedy, so he brought away only a knot from a-reed and a morsel of stone. Halfway back he met a herd-girl, who was carrying a jug of curdled milk and a leavening pot, and who was intending to go to Atreya, as she was suffering greatly with her eyes. Jivaka asked her where she was going. When she had told him, he showed her,a remedy which was near at hand. .She applied it, and was cured at once. Full of joy thereat she said, “Take this pot and this jug of curdled milk.” He accepted the pot, but he gave her back the jug of curdled milk. Then he went on his way carrying the pot.</p>
+<p>Now the Brahmans’ sons saw some elephant tracks in the middle of the road, and took to inspecting them. When Jivaka came up with them, he asked what those marks were. “Footprints of an elephant,” they replied. He said, “ Those are the footprints of an elephant, not male but female, blind of the right eye, and about to bring forth young to-day. On it a woman was riding. She too is blind of the right eye, and she will bear a son to-day.”</p>
+<p>When they had all returned to Atreya, each of them showed what he had brought away with him. Atreya said, “O Bralimans’ sons, all these things are remedies, This one is of use in such and such an illness, and the others in other illnesses.” When Jivaka was asked what he had brought, he said, “O teacher, all things are remedies; there exists nothing which is not a remedy. However, I have brought with me the knot of a-reed, a morsel of stone, and a leavening pot.”</p>
+<p>“ Of what use are these things?”</p>
+<p>“Tf a man is stung by a scorpion, he can be fumigated with the reed knot and healed with the leavening pot, and with the morsel of stone can a pot of curdled milk be broken at harvest-time.”</p>
+<p>Atreya laughed. The Brahmans’ sons thought that the teacher was displeased with him, so they said,“ O teacher, do you suppose that is all? We saw the track of an elephant in the middle of the road, and Jivaka declared that the track was that of a female elephant, blind of the right eye and big with young, and that it will bring forth a young elephant to-day; and also that a woman had been seated upon it, who was also pregnant and blind of the right eye, and who will give birth to-day to a son.” Atreya asked, 4O Jivaka, is this true?” “ Yes, O teacher.” “ How did you know whether the footprints were those of a male or of a female elephant?” “© teacher,” replied Jivaka, “how could I, who was brought up in a royal family, help knowing that? The footprints of a male elephant are round, those of a female elephant are oblong.” “How did you know that she was blind of the right eye?” “Because she had eaten the grass which grew on the left side only.” “ How did you know that she is big with young ?” “Because she had pressed hard with her feet.” “How did you know that she will give birth to a male foal?”<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">10</a></sup><sup id="fnref:p163-2"><a class="footnote-ref" href="#fn:p163-2">11</a></sup><sup id="fnref:p163-3"><a class="footnote-ref" href="#fn:p163-3">12</a></sup><sup id="fnref:p163-4"><a class="footnote-ref" href="#fn:p163-4">13</a></sup><sup id="fnref:p163-5"><a class="footnote-ref" href="#fn:p163-5">14</a></sup></p>
+<p>“ How did you know that she was with child?”</p>
+<p>“Because the heels of her feet had made the deepest impression. All this is so, but if the teacher does not believe me, let him send one of the Bralimans’ sons to the inn.”</p>
+<p>Atreya sent some of them there, and all turned out to be just as Jivaka had said. Then Atreya said to the- Brahmans’ sons, ‘‘O Brahmans’ sons, have ye comprehended? After such a fashion is Jivaka’s intelligence remarkable.”</p>
+<p>Jivaka had learnt the whole art of healing, with the exception of the operation of skull-opening. Now a man who was atilicted by a cerebral malady came to Atreya and asked him to treat him. Atreya replied that the man must dig a pit that day and provide it with dung, and that next day he would take the case in hand. When Jivaka heard this, he went to him and said, “O friend, all that I have learnt have I learnt for the benefit of mankind. As I have not yet learnt the operation of skull-opening, hide me away so that I may see how you perform it.’ Atreya promised to do so, and showed him a place to hide in.</p>
+<p>When Atreya came, he placed the man in the pit, opened lis skull, and was about to seize the reptile with his pincers, when Jivaka cried out, “O teacher, be not hasty in seizing it; otherwise this son of a good family might die to-day.”</p>
+<p>“ Ave you there, Jivaka?” asked Atreya,</p>
+<p>“Yes, teacher,” he replied.; “ How then ought I to seize the reptile ?” “© teacher, warm the pincers and touch its back therewith. hen, if the reptile draws its arms and feet together, give it a toss out.” When all this had been done the man was cured. Then Atreya said, “O Jivaka, go and bathe, and then come tome. As I am much pleased, I will communicate to you after what fashion the skull is opened.” Jivaka bathed, and Atreya showed him after what fashion the skull ought to be opened. Then Atreya said, “OQ Jivaka, as I earn my bread thereby, do not practise the art in this country.”</p>
+<p>“O teacher, I will act accordingly.”</p>
+<p>With these words Jivaka paid his respects to Atreya. Then he went to King Pushkarasirin, and informed him that, as he had now learnt the art of healing, he was about to take his departure. Now there were in the borderland at that time some enemies of Pushkarasarin named Pandavas. Then said the king, “O Jivaka, my enemies the Pandavas are in the borderland; bring them to discomfiture by the force of your intelligence, and afterwards come back here. Then will we proceed after the fashion of the world.” Jivaka promised to do so. As soon as a fourfold army had been equipped, he set out, discomfited the Pandavas of the borderland, took hostages and tribute from them, and then, having returned safely, handed over to the king what he had taken. The king was greatly pleased, and bestowed presents on Jivaka, as Jivaka did on Atreya. Jivaka journeyed by degrees to Bhadraimkara, and having arrived in that city, spent the summer there. After learning there the Sastra, “Language of all Creatures,” he departed from Bhadrafikara. Seeing a man carrying a load of wood to the city, of whom nothing was left but skin and bone, and the whole of whose body was dropping sweat, he said to him, “O friend, how came you into such a plight?” The man replied, “I know not. But I have got into this state since I began to carry this load.” Jivaka carefully inspected the wood, and said, “ Friend, will you sell this wood ?” “Yes!” “For how much money ?” “For five hundred Karshaipanas.” Jivaka bought the wood, and when he had examined it, he discovered the gem which brings all beings to belief. The virtue of the gem is of this kind: when it is placed before an invalid, it illuminates him as a lamp lights up all the objects in a house, and so reveals the nature of his malady. When Jivaka had gradually made his way to the Udumbara land, he found there a man who was measuring with a measure, and who, when he had finished measuring, inflicted a wound upon his head with the measure. When Jivaka saw this, he asked him why he behaved in that way. “ My head itches greatly.” “Come here and I will look at it.”</p>
+<p>The man lay down and Jivaka examined his head. Then he laid on the man’s head the gem which brings all beings to belief, and it immediately became manifest that there was a centipede inside. Thereupon Jivaka said, “O man, there is a centipede inside your head.” The man touched his feet and said, “Cure me.” Jivaka promised to do so, but he thought, “I will act according to the words of the teacher.” So he said, “ O man, dig a pit to-day and have dung in readiness. I will take your case in hand to-morrow.” The man touched his feet and went away. Next day Jivaka placed the man in the pit, opened the skull with the proper instrument, touched the back of the centipede with the heated pincers, and then, when the centipede drew its arms and feet together, he seized it with the pincers and pulled it out. Thereupon the patient recovered, The man gave Jivaka five hundred Karshapanas, which he sent to Atreya.</p>
+<p>After this JIvaka came to the Rohitaka land. A householder had died there who had possessed a park with beautiful flowers, fruits, and water, and who, as he had been excessively fond of the garden, had been born again there among the demons, When his son became master of the house, he appointed a certain man to watch over the park. The watchman, however, was killed by that demon, as was also a second watchman, after which the son of the deceased householder abandoned the park. Thereupon a dropsical man, whom all the doctors had given up, came to that park and took up his quarters there for the night, thinking that it would not much matter if the demon were to kill him. Now it happened that Jivaka also spent the night in this park. The demon began to threaten the dropsical man. Then stepped forward the Dropsy and said, “As I have already taken possession of this man, wherefore do you threaten him? Is there no one here who will fumigate you with the smoke of goats’ hair ? That would make you fly twelve yojanas away?” The demon replied, “Is there no one here to give you radish-seed pounded and beaten up in butter? Thereby would you be broken to pieces.” Jivaka heard all this, and next morning he visited the householder, and asked him why he had abandoned the park which was so rich in flowers, fruits, and water. The householder told him all that had occurred. Then said Jivaka, “O householder, fumigate the park with the smoke of goats’ hair. Then will the demon fly twelve yojanas away.” The householder did so, and the demon flew twelve yojanas away. This householder also gave five hundred Karshapanas to Jivaka, who sent them as before to Atreya.</p>
+<p>Afterwards Jivaka asked the dropsical man why he abode in the demon-haunted park. The man told him everything that had occurred. Jivaka said to him, “Swallow radish-seed pounded and beaten up in butter, and you will recover.” The man took the remedy and recovered his health. This man also gave five hundred Karshapanas to Jivaka, who, as before, sent them to Atreya.</p>
+<p>Jivaka gradually made his way to Mathura, where he rested under a tree outside the city. Now it had come to pass there that a wrestler was smitten by an antagonist, and his bowels were displaced, so that he died and wus carried out to be buried. A vulture and her little ones had their nest on a tree, and one young vulture said, “Mother, give us flesh.” She replied, “Children, where is flesh to be found?” The young birds said, “ Mother, as that Malla who was smitten in wrestling is dead and has been carried out, flesh is to be found there where he is,”</p>
+<p>“QO children, the king of doctors, Jivaka, has come here, and will set him to rights again.”</p>
+<p>“ Mother, in what manner will he set him to rights?”</p>
+<p>“ By applying a certain powder to his bowels.”</p>
+<p>Jivaka overheard all this. So he arose and went to where the corpse was, and inquired, saying, “ Honoured sirs, whom have ye here?”</p>
+<p>“A man who died after being struck down while wrestling,” was the reply.</p>
+<p>“Lay him down that I may look at him,” said Jivaka,</p>
+<p>The dead man was laid down, and Jivaka placed on his head the gem which brings all beings to belief. Perceiving that the man’s entrails had been displaced, he blew some powder into the body through a hollow reed, and as soon as the powder had reached the entrails the man recovered. This man also gave five hundred Karshapanas to Jivaka, who, as before, sent them to Atreya. Now there was in Mathura a householder who had a wife of consummate youth and beauty, whom he loved exceedingly. After his death he was born again as a reptile in the lower part of his wife’s body. ... When she heard that the physician Jivaka had arrived, she went to see him, and said that she was ill, and that he must treat her. . . . He ordered her to lay aside her garments, and then he expelled the worm in the way in which, as will presently be described, he vot rid of the centipede which had crept intoa man’s ear, Whereupon the patient recovered. As her desires were enhanced by passion, she made overtures to him, but he shut his ears and said, “You seem to me like a Rakshasi, I who have cured you am contented with having done so.” She also gave him five hundred Karshipanas, which likewise he sent to Atreya. After this Jivaka went on by degrees and reached the shore of the river Yamuna. There he saw a corpse which, when the fish twitched the sinews of its heels, opened its eyes and smiled. Observing all this, he became aware of the connection which exists between the sinews and the rest of the body.</p>
+<p>Having gradually made his way to Vaisali, he found there a wrestler the ball of whose eye protruded in consequence of a blow from a fist. Jivaka paid him a visit, pulled the sinews of his heel, and restored the eye to its right place. This man also gave him five hundred Karshapanas, which he gave to Abhaya’s mother. At Vaisali there lived a man into whose ear a centipede had crept, and had therein given birth to seven hundred young ones. Tormented by his pains in the ear, this man went to Jivaka and intreated him to cure him. Jivaka said to himself, “ Hitherto I have acted in accordance with my teacher’s instructions, but now I will act according to my own intelligence.” He said to the man, “Go and make a hut out of foliage, carpet it with blue stuff, place a drum underneath, and make the ground warm.” The man provided everything as he was told. Then Jivaka made the man lie down, sprinkled the ground with water, and beat the drum. Thereupon the centipede, thinking that the summer was come, crept out. Then Jivaka placed a piece of meat on the ear. The reptile turned back, but presently came out again with its young ones, and they all laid hold of the piece of meat. Whereupon Jivaka flung it into the flesh-pot, and the man recovered his health. He gave Jivaka five hundred Karshapanas, and Jivaka gave them to Abhaya’s mother. After a time Jivaka came to Rajagrha, and King Bimbisara, hearing of his arrival, ordered Prince Ajatagatru to go out to meet his elder brother. The prince set out on the way. But when Jivaka heard that Prince Ajaitagatru was coming to meet him, he reflected that if he consented to this reception, Ajatasatru, when he became king, might do him some harm. So he turned back, and entered the city by another gate.</p>
+<p>On another occasion, when Jivaka was strolling along surrounded by a great crowd, a Brahman who was afflicted with an eye disease accosted him, and begged him to prescribe a remedy. He replied angrily, “ Sprinkle the eye with ashes.” The man, who was of a simple nature, did as-he was told, and he became well.</p>
+<p>Another man, also afilicted with an eye disease, was on his way to visit Jivaka, when the Brahman saw him and asked him where he was going. When the man had told him, the Brahman said, “ What need have you of Jivaka ? Do what he told me to do.” The man gave heed to the words of the Brahman, sprinkled his eye with ashes, and became blind.</p>
+<p>At another time, a tumour formed on the crown of King 3imbisdra’s head. He ordered his ministers to summon the physicians. The ministers did so, and the king told the physicians to treat the tumour. They said, “O king, as the great physician Jivaka is here, why should we deal with it?” Sothe king ordered Jivaka to be summoned. When he had been introduced, the king asked lim to undertake the case. He consented to do so, on the condition that he should be allowed to give the king his bath. Then he anointed the tumour with myrobalan and with ripening substances, and he poured over it five hundred jugs of water in which such substances had been infused. When it was ripe he secretly touched it with a razor and squeezed it out. Then he applied healing remedies, and poured over it five hundred jugs of water in which such substances had been infused. Whereupon the wound healed so completely that the skin and the hair were perfectly even. When the king’s bath was finished, he said that Jivaka was now to begin the operation. Jivaka replied, “ O king, be pleased to partake of food.” When the king had eaten, he again called upon Jivaka to proceed. “O king,” said Jivaka, “ the operation has been performed.” The king would not believe this, but when he felt with his hand, he could not find the place where the hurt had been. Moreover, when he took a mirror and looked in it, he could see nothing. He asked his wife, but neither could she find the place where the hurt had been. The king was greatly astonished, and he said to his ministers, “ Honoured sirs, appoint Jivaka king of the physicians.” Lut the man who had become blind said, “ O king, is it from love towards your son or on account of his knowledge of things that you give him this appointment?” The king replied, “On account of his knowledye of things.” The blind man said, “ However this may be, he has not cured me.” Jivaka said, “O man, I have never seen you before; how, then, could I have cured you?” The blind man replied, “That is true; but he to whom you did prescribe a remedy taught me what to do.” “ What did he teach you to do?” “Such and such things.” “Your nature and that man’s nature are different,” said Jivaka. “Now do this and that, and you will be made whole.” The man acted accordingly and was made whole. Then he said, “O king, be pleased to let Jivaka be appointed king of the physicians.” So Jivaka was seated upon an elephant, and with great pomp was installed king of the physicians. There lived in Rajagrha a householder who suffered from a swelling of the glands, and had been given up by all the physicians. He resolved to go to Jivaka. If he could be cured by him, well and good; if not, then he was ready to die. He came to Jivaka, and entreated him to<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">15</a></sup> cure him, Jivaka said that the remedies which his case required were hard to find. Thus the man thought, “As even Jivaka has given me up, what is there for me to do? As my time has come, I will die of my own accord.” So he went away to the cemetery. Now a corpse was being burnt there, and an ichneuwmon and a lizard, which were fighting with one another, fell into the fire. Being tormented by hunger, he devoured them both. Then he drank some rain-water which he found in the cemetery, and afterwards he betook himself to a cattle-shed in the neighbourhood of the cemetery, where he fed upon kodrava+ porridge and sour milk mixed with butter. Thereupon the tumour gave way, and he, after it had discharged upwards and downwards, was restored to health. At another time Vaideht suffered from a tumour in the groin, She communicated the fact to the king, who ordered Jivaka to cure his stepmother. Jivaka undertook the case, prepared a poultice, and asked her to sit down upon it, After examining the poultice on which she had sat, he perceived where the diseased spot was. Then he applied maturing means, and when he saw that the tumour was ripe, he concealed a lancet in the poultice, and gave directions to the queen-mother as to how she was to sit down upon it and rise up again. She acted accordingly, and the tumour gave way as soon as it was pricked by the lancet. He then caused it to be washed with bitter water mixed with healing substances, and applied healing substances to it, after which she became well. Jivaka went to the king, who asked him if he had healed his stepmother. He replied that he had done so. “But you have not looked upon her without her clothing ?”<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">16</a></sup> king marvelled greatly, and gave orders to the ministers to install Jivaka a second time as king of the physicians, But the man with the swelling of the glands, to whom Jivaka had said that it would be difficult to find a remedy for his ailment, asked the king whether he had ordered Jivaka to be installed as king of the physicians out of love for his son or on account of that son’s knowledge of things. The king replied, “On account of his knowledge.” “ However this may be, he has not cured me.” “O man,” said Jivaka, “I did not undertake your case. I merely said that it would be difficult to find you a remedy.” “« What is the remedy in my case?” asked the man. “Tf on the fourteenth day of the waxing moon,” replied Jivaka, “a fair-haired man dies and is burnt at the cemetery; and if at that time an ichneumon and a lizard are fighting with one another and fall into the fire; and if you eat both of them, and then drink of the water of the rain poured down by Mahesvara on the cemetery; and if you afterwards partake of kodrava porridge and curdled milk mixed with butter, in that case you will recover. It was because I thought of all this that I told you that the remedy would be a difficult one to find.”</p>
+<p>Then the man said, “ Your knowledge is excellent, for these are the very things of which I have partaken.” And he joyfully exclaimed, “ O king, as Jivaka deserves to be king of the physicians, let him be appointed to that office.” And so Jivaka was for the second time installed as king of the physicians. At the time when Ajatagatru, impelled by Devadatta, the friend of vice, deprived of his life his father, the lawful king, he fell ill with an internal tumour. He called upon the physicians to cure him. They replied, « O king, as your elder brother is here, Jivaka, the king of the physicians, wherefore should we cure you?” So the king told his ministers to call in Jivaka. This was done, and the king charged him to remove the tumour, which he undertook to do. Jivaka reflected that the tumour might yield to one of two influences, either that of excessive joy or that of excessive wrath. And that as it would be impossible to arouse excessive joy within so sinful a man, it would be necessary at all risks to excite in him excessive wrath. So he told the king that he could heal him, provided that the king would feed on Prince Udajibhadra’s flesh. When the king heard this he became furious, and cried, “Very good! Ihave killed my father, and you want to put Udajibhadra to death. Then if I die of this complaint you will be king.” Jivaka replied, “Such ave the means of effecting a cure; in no other way can I restore you to health.” When the king had given his consent, Jivaka brought Prince Udajibhadra before the king, robed in all stately array, and said, “O king, take pains to look well at Prince Udajibhadra, for after this you will not be able to see him again.” Having thus exhibited him, he took him to his own house and there hid him away. He then went to the cemetery of Sitavana in search of human flesh. There was no lack of corpses there, and from one of these corpses he took some flesh and carried itaway with him. This he prepared with the most excellent materials, and then he served it up to the king at dinner-time. When King Ajatasatru had received the bowl of flesh-broth, and was preparing to partake of it, Jivaka seized it, hit him over the head with it, and said to him, “O evil-doer, you have taken the life of your own father, and now you want to feed on the flesh of your own son.”</p>
+<p>The king cried in his wrath, “If this be so, why have you put him to death?”</p>
+<p>As he thus broke out in anger, his tumour gave way, and discharged upwards and downwards, its contents coming to light mixed with blood from the wound. When the king saw that, he fell fainting to the ground. But after he had been sprinkled with water he came to himself, and then, when he had bathed and partaken of strengthening nourishment, he recovered his health.</p>
+<p>After that, Jivaka brought before the king Prince Udajibhadra arrayed in all state, and touched the king’s feet and said, “O king, here stands Prince Udajibhadra. I would not deprive an ant of its life, not to speak of the prince. But as it was only by this contrivance that the king’s life could be saved, therefore did I contrive it.” The king marvelled greatly, and gave orders to his ministers to install Jivaka for the third time as the king ofthe physicians. The ministers set him upon an elephant and with great pomp installed him for the third time as king of the physicians.</p>
+<p><em>Scan pages 141–175 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tibetan_Tales,_Derived_From_Indian_Sources:_Tra.../nid=3071852">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p141-1">
+<p>Kah-gyur, vol. iii. pp. 50*-67*. 249, a portion of Jivaka’s wonder- Spence Hardy has given in his ful cures, and also some varying “Manual of Buddhism,” pp. 237- accounts of his origin.—S, ? For an account of the origin and history of these nobles, see Spence Hardy’s “ Manual,” p. 235.&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>Properly a house with a belvedere or small tower.—S,&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>who is this ?”&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-2">
+<p>King Pradyota.”&#160;<a class="footnote-backref" href="#fnref:p153-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-3">
+<p>Who is that ?”&#160;<a class="footnote-backref" href="#fnref:p153-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-4">
+<p>A few lines have been omitted here,&#160;<a class="footnote-backref" href="#fnref:p153-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>Literally “having lizard-arrow- with a broad point, and-godhd. “an spokes” [Eidechsen-Pfeil-Speichen]. iguana, a very large sort of lizard”? There is perhaps a connection be- (Childers, p. 149).--S. tween godhana, a kind of arrow&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>(‘care of a young child, care of a&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>Or Jivakakumirabhrtya, the first form in Burnouf, “Lotus de la Bonne</p>
+<p>pregnant or lying-in woman, mid- Toi,” 449. the second in Childers</p>
+<p>wifery.”—Monier Williams.] Both</p>
+<p>names are personifications of the sub voc. Komarabhacco, See Boht-</p>
+<p>healing art. See also’ Hardv, lingk-Roth under Auméirabhrtyc,</p>
+<p>‘‘Manual of Buddhism,” p. 238.—S. a branch of the medical art&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>Because she pressed hardest on the right side,”&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-2">
+<p>How did you know that a woman had been riding on the elephant ?”&#160;<a class="footnote-backref" href="#fnref:p163-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-3">
+<p>From her track in the road when she alighted.”&#160;<a class="footnote-backref" href="#fnref:p163-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-4">
+<p>How did you know that she was blind of the right eye 2”&#160;<a class="footnote-backref" href="#fnref:p163-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-5">
+<p>Because as she walked she plucked the flowers which grew on the left side only.”&#160;<a class="footnote-backref" href="#fnref:p163-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>See Béhtlingk-Roth under gulma gland, [Skt.] so as to be seen exter- (‘any glandular enlargement in the nally,” &amp;e.—Monier Williams.]—S. abdomen, as that of the mesenteric&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>How then did you manage 2” When Jivaka had described what he had contrived, the } Kodrava, “a species of grain eaten by the poor, Paspalum Scrobiculetum,”?&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="sudhana-avadana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. SUDHANA AVADANA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. SUDHANA AVADANA
+</div>
+</div>
+</a>
+<a href="visakha.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. VISAKHA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. VISAKHA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

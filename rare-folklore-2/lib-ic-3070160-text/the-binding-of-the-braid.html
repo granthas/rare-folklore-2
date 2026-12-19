@@ -1,0 +1,472 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-folklore-2/rare-folklore-2/lib-ic-3070160-text/the-binding-of-the-braid.html">
+<link rel="prev" href="the-triumph-of-true-love.html">
+<link rel="next" href="notes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ff2975f781"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. THE BINDING OF THE BRAID - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-the-binding-of-the-braid" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. THE BINDING OF THE BRAID
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales from Hindu Drama (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-from-hindu-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+TALES FROM HINDU DRAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vision-of-vasavadatta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE VISION OF VASAVADATTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-clay-cart.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CLAY CART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ministers-signet.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE MINISTER’S SIGNET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-later-story-of-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE LATER STORY OF RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-triumph-of-true-love.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE TRIUMPH OF TRUE LOVE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. THE BINDING OF THE BRAID
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-binding-of-the-braid.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. THE BINDING OF THE BRAID
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-binding-of-the-braid" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 THE BINDING OF THE BRAID
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-binding-of-the-braid" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 THE BINDING OF THE BRAID
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-the-binding-of-the-braid">Chapter 6: THE BINDING OF THE BRAID<a class="headerlink" href="#chapter-6-the-binding-of-the-braid" title="Permanent link">&para;</a></h1>
+<h2 id="61-the-binding-of-the-braid">6.1 THE BINDING OF THE BRAID<a class="headerlink" href="#61-the-binding-of-the-braid" title="Permanent link">&para;</a></h2>
+<p>caste. Adtsura setiled them in Bengal, for the purpose of reviving the Brahminical rites, which had decayed in that province during the long prevalence of the Bauddha cult. The descendants of these immigrants are the Kulinas of Bengal. Bhatta Narayana was the last of the great Sanskrit dramatists.</p>
+<p>LIST OF PERSONS</p>
+<p>YUDHISHTHIRA. The eldest of the Pandavas.</p>
+<p>BHIMASENA.</p>
+<p>A RULA. His younger brothers.</p>
+<p>SAHADEVA.</p>
+<p>KRISHNA. Friend and ally of the Pandavas.</p>
+<p>DHRITARASHTRA. Father of the Kauravas.</p>
+<p>DURYODHANA. Eldest son of Dhritarashtra.</p>
+<p>DUSSASANA. One of his younger brothers.</p>
+<p>KARNA. King of the Angas, friend of the above.</p>
+<p>KRIPA. A preceptor of the Kauravas.</p>
+<p>ASVATTHAMA. Nephew of Kripa.</p>
+<p>DRAUPADI. Wife of the Pandavas,</p>
+<p>BHANUMATI. Wife of Duryodhana.</p>
+<p>GANDHARI. Wife of Dhritarashtra.</p>
+<p>DUSSALA. «Sister of Duryodhana. THE Pauravas ruled at Kurukshetra. Santanu, who was one of their great kings, had two grandsons, Dhritarashtra and Pandu. The former being blind, the latter ruled over the kingdom. Dhritarashtra had a hundred sons, generally called the Kauravas, of whom Duryodhana was the chief, while Pandu had five sons, Yudhishthira, Bhima, Arjuna, Nakula and Sahadeva. When Pandu died, disputes arose about the succession, and there was intense jealousy between the cousins. Duryodhana first attempted to have the Pandava brothers murdered; but failing in his design to obtain the kingdom by this means, he invited Yudhishthira to the arbitrament of the dice. On the first throw Yudhishthira staked all his wealth and lost it; the gambling-fever then so got hold of him that he made Draupadi the stake of the next throw. That, too, he lost. Worse still, was the insult of Dussasana, younger brother of Duryodhana, who seized Draupadi by her braid of hair and dragged her from the Pandava house. The braid thus untied by the evilhearted Dussasana, Draupadi from that time on let loose to keep in memory the insult she had suffered.</p>
+<p>This incident naturally increased the enmity between the cousins. Yet Yudhishthira, who was of a peaceful temper, advised his younger, brothers to forgive and not to retaliate on Duryodhana and his haughty brothers. He also sought Krishna’s aid to induce Duryodhana to give the Pandavas five towns to rule, Indraprastha, Vrikaprastha, Jayanta, Varanavata and another place, and so to effect a peace. But Bhimasena, the second of the Pandawa brothers, a giant in stature and a hero of great ‘valour, felt that all this trafficking was a sign of cowardice and fumed and fretted while it was going on. He burned with the desire to grind the Kauravas to dust in battle, and above all with his club to beat Duryodhana todeath. He told Sahadeva, his youngest brother, that even if they concluded peace, he would not keep the agreement, but would fight the Kauravas single-handed, and cared not if thereby he disobeyed the injunctions of his elder brother.</p>
+<p>He would have forthwith gone to the armoury to equip himself for battle. But in his angry excitement, he walked absent-mindedly to Draupadi’s apartments. There sitting on the floor, he lamented Yudhishthira’s loss of heroism, till, accompanied by her maid, Draupadi came to him, her bosom heaving sighs and her eyes blinded with tears. He took her by the hand, seated her by his side, and, looking into her face, asked her why she was thus dejected. Her emotion would not let her answer, and she signed to her maid, who, with folded hands, told how the Princess had gone with Subhadra to bow before the feet of Gandhari, and how Bhanumati had asked _ her, ‘Now that they have begged for five towns, why are your tresses yet untied?’ On hearing this tale Bhimasena took this dread vow, ‘ These hands of mine shall bind your braid, when they are red with the blood of Duryodhama.’</p>
+<p>Suddenly there arose the sound of many drums. The chamberlain hastened in with the news that Krishna, the ambassador of the Pandavas, had been treated, with outrage by the Kauravas. They had attempted tp seize and bind him, but, in his anger, he blazed with a supernal effulgence that blinded them, and had returned to the Pandavas camp unharmed. An ambassador’s person was always sacred; the Kauravas had broken a holy observance. Is it strange that Bhimasena’s fury was yet more inflamed by the tale of their disrespect ?</p>
+<p>Then there was heard a voice, crying aloud, ‘Drupada, Vrishni, Andhaka, Sahadeva, and others, commanders of our battalions, and you, leaders of the Kaurava forces, listen all! The fire of Yudhishthira’s anger has been kept under till now, because of his plighted word, his forgiving spirit and his desire for peace in the family. But since Draupadi has been insulted by Dussasana, it has burst into flame and blazes through the great forest of the Kaurava race.’</p>
+<p>Soon the Great War began, and had raged for several days. Bhishma, the grand-uncle of the combatant heroes, the conqueror even of Parasurama, he who was general of the Kauravas, had been struck low by the Pandavas and lay, mortally wounded, on a bed of arrows, awaiting his death. On the other side, Abhimanyu, the young son of Arjuna, though, almost a child, he had vanquished single-handed a host of veteran archers, had been slain. Duryodhana left the field that, in the company of his wife, he might rejoice at the death of Abhimanyu, and congratulate Karna, Drona, Jayadratha and their fellows by whose joint efforts Abhimanyu was overthrown and killed.</p>
+<p>Bhanumati, his queeny had gone to pay her morning obeisance to Gandhari, her husband’s revered mother. As she returned to her tent where Duryodhana awaited her, she narrated to her attendants a distressing dream of the pre-vious night. In a dream she sat in her garden and saw a mongoose of resplendent form kill a hundred serpents. Now the Kauravas were a undred in number, and Nakula, the mongoose, was also the name of one of the Pandavas; she, therefore, feared that the dream foreboded disaster to her husband’s side. Her maid agreed with her that the vision was inauspicious, and suggested that the portended evil might be warded off by puja to the Gods and gifts to the Brahmans. Duryodhana overheard their conversation; his left eye throbbed, which he thought another bad omen, but he heartened himself with the memory of what the sage Angiras had sung, that the motions of the stars, dreams, omens, and gifts to the Gods yield only chance fruit.</p>
+<p>By this time the chariot of the Lord of Day had risen above the Eastern Mountain; his orb shone like burnished gold and had quenched the red lightof thedawn. Bhanumatiordered her maid to bring her the vessel containing the materials for the worship of the Sun. At this moment Duryodhana came softly forward and, taking the vessel from the maid’s hands, gave the contents to his wife, who did not perceive his presence. She, bowing to the Sun, thus prayed: ‘O Lord, who art the thousand-leaved lotus of the sky’s vast lake! Saffron mark on the forehead of the damsel of the eastern sky,! Jewelled lamp of the universe, unrivalled in beauty !,Whatever of evil portent was in my dream of ‘last night, turn it into a benediction on my husband and his brothers.’ She called to the maid for flowers. Duryodhana presented the flowers to her, and in doing so his hand chanced to touch hers; whereon he clumsily dropped the flowers on the ground. Bhanumati angrily scolded her maid, as she thought, for her negligence; but when she turned and saw that it was her lord she modestly bent her head. He said, ‘ My queen, this attendant of yours is certainly unskilful in such duties; but the queen has the power to punish him.’ Then, seeing that she stood silent, he added, ‘ Why are you without a word? Cast on me, your servant, the glance of favour; speak to me and I shall wait on you with folded hands.’</p>
+<p>Bhanumati asked him to allow her to perform a vow. He replied that he had heard of her dream ; but bade her not to trouble herself with prayer and sacrifice. Knowing that he maintained battalions that stretched to the four quarters of the sky and caused the earth to quake, why should she thus be lost in fear?</p>
+<p>Suddenly there was heard a great uproar, which much affrighted Bhanumati, so that she clung to Duryodhana, her lord. And he calmed her, telling her that there was no cause for alarm; for it was but the noise of a fierce wind that blew from every quarter; and he led her tenderly to a sheltered place.</p>
+<p>Of a sudden there rushed in the chamberlain, who cried, ‘ Broken, broken!’ The king and queen turned, started and wondered. when he added, ‘ Broken is the standard-post of your chariot, shaken by this térrible wind; the wild clanging of its bells was as the cry of woe.’ Now this was a bad omen, to avert which the family priest was ordered to offer due oblations. Hardly was the order given when the doorkeeper announced the arrival of Duryodhana’s sister, Dussala, who came with the mother of her husband, Jayadratha, king of the Sindhus. They presently appeared before Duryodhana and fell at his feet, tears streaming from their eyes. The elder lady announced that Arjuna, fired by rage at the death of his son, Abhimanyu, had vowed to slay Jayadratha before the sun set. Duryodhana replied scornfully that Arjuna, who, when he saw Draupadi dragged by the hair, displayed no anger, was not one whose resentment she need fear. Still she was not reassured. ‘ Why then,’ said Duryodhana, to comfort her, ‘ Arjuna is sure of death. For Jayadratha, surrounded and helped by the Kaurava troops, is certain of victory.” And he bade his servants to make ready his chariot that he might join the fray. Nevertheless in the battle Arjuna fought fiercely, and slew the lord of the Sindhus, and set before the goblins a rich fare.</p>
+<p>After Bhishma had been struck down, Drona, the Brahman Acharya, the teacher of archery to the warring cousins, became the commander-in-chief of the Kaurava forges. He, who had learnt the use of all weapons from Parasurama, fought valorously on the field of battle, till in his hearing were uttered by Yudhishthira, who was reputed never to speak falsehood, the words, Now has been slain Asvatthama’, and the words, the elephant’ were added in an ‘inaudible tone. Drona, who lived only for the sake of his son, Asvatthama, was overwhelmed by what he thought was the news of the death of his son, so that he threw down his arms, and sat on the battlefield, tears flowing ceaselessly from his eyes. And Dhrishtadyumna, Draupadi’s brother, laid hands violently on Drona, the Acharya, seized him by his grey hairs, and cut off the head of the preceptor of the three worlds.</p>
+<p>Meanwhile Asvatthama was preparing to join his father in the battlefield. Filled with the joy of battle and drawing his gold-hi]ted sword, the blade of which had a sheen like that of watercharged clouds, he made ready to descend on the field of battle. As he went, he heard the clamour of soldiers, horses and elephants running from the fight. He saw Karna, king of the Angas, his own uncle Kripa, and others retiring from the battle and wondered how under the leadership of his valiant father defeat could happen.</p>
+<p>While he stood in amazement, there ran up to him Drona’s charioteer covered with wounds and fell at his feet. In broken accents he narrated the misfortune that had happened, and Asvatthama swooned at the tale. Before him, as he came to, stood his uncle Kripa. Asvatthama vowed that he would join his father immediately in the world of the ancesters. But Kripa dissuaded him from rash suicide, reminding him of the need for him to live and perform the svaddha ceremonies due to his father. The young hero burst into a torrent of curses upon Dhrishtadyumna for so dastardly beheading an old veteran who had laid down his arms, upon Yudhishthira, the ever-just, whose single lie had caused the fatality, upon Krishna, Satyaki, Arjuna and Bhima for conniving at this atrocity. He vowed to extirpate the vile race of Kshattriyas, even as Parasurama did, and summoned his chariot that he might fylfil his vow. But Kripa urged his nephew to o to the battlefield only as his father’s successor in the command of the Kaurava hosts, for after Bhishma and Drona, he was the most competent to lead them on to victory. And Asvatthama agreed, and with Kripa departed to Duryodhana’s tent that he might propose himself as commander-in-chief.</p>
+<p>Meanwhile Duryodhana and Karna debated the reason why Drona, on hearing of his son’s death, cast away his weapons at a moment when he should rather have taken them up. ‘ After all,’ said Duryodhana, ‘a Brahman is but a Brahman; grief robbed him of his valour, and the meekness of the Brahman overcame his sense of a general’s duty.’ Karna however, thought otherwise and suggested that Drona’s aim was the coronation of Asvatthama as Emperor, after the princes of both sides had fallen in the war. Duryodhana agreed; ‘Doubtless,’ he added, ‘for that reason he looked on idly when Jayadratha was done to death by Arjuna.’</p>
+<p>At this moment, Kripa and Asvatthama entered; Duryodhana descended from his seat, bowed to Kripa and embraced Asvatthama and seated them by his side, Asvatthama weeping the while. They said Karna, ‘Son of Drona, stay your tears;’ and Duryodhana said, ‘Son of my Guru, your sorrow is not greater than mine; if he was your father he was no less dear to me, being my father’s beloved friend. He was my teacher of archery as well as yours.’</p>
+<p>Asvatthama replied, ‘ Helped by your sympathy, I should doubtless cast off my load of sorrow. Yet, so long as I live, how can I forget the contumely my father suffered or his outrageous death.’ And he uttered this vow: ‘ Every warrior among the Pandavas who proudly bears arms, every scion of the stock of Dhrishtadyumna, be he child or man or infant unborn, every witness of the insult, so long as I have breath or strength to fight, will I strive to slay.’ Duryodhana approved of this vow, whereupon Kripa suggested that so great an oath entitled Asvatthama to the command of the forces. To this, however, Duryodhana replied that he had already promised the supreme command to Karna. And Asvatthama declared that if he were made commander, he would kill all Duryodhana’s enemies before nightfall. ‘ Fool,’ Karna burst out, ‘such idle prating as yours does not befit a hero.’ Then ensued an angry altercation, which ended by Asvatthama’s saying, ‘ On your head, swollen with pride, will I plant my left foot; hinder me if you can.’ Karna retorted that he would cut off Asvatthama’s foot, since being a Brahman, he might not be killed; and Asvatthama cut off his Brahminical thread, as a symbol that he renounced his caste, and challenged Karna to single combat. Both drew their swords, but were prevented by Duryodhana and Kripa from striking each other. Asvatthama, in his wrath, threw down his sword, and vowed that till Karna was killed in battle, he would not take it up again. And Karna scornfully retorted that to lay down arms was a hereditary accomplishment with Asvatthama.</p>
+<p>This foolish quarrel was interrupted by a voice frpm the battlefield, crying, ‘ Ah, miscreant, who didst foully drag Draupadi by the hair! Base son of Dhritarashtra, have I at last met thee! Karna, Duryodhana, and all you, enemies of the Pandavas! I have gripped Dussasana as in a vice; save him who can.’ Asvatthama heard the cry and said to Karna, ‘ Lord of Anga, commander of the Kauravas, protector of the world, by your prowess go and save Dussasana from Bhimasena.’ And Karna rose hastily and went to the battlefield, saying, ‘Can Bhimasena cross the shadow of Dussasana, while I am alive? Fear not.’ Asvatthama called on Duryodhana also to help his brother; and Duryodhana mounted and rode to the battlefield. The uproar of the fight that ensued fell on Asvatthama’s ears like the sound of a tempest; for Arjuna assailed Karna and Duryodhana with an endless shower of arrows, so that they might not rescue Dussasana from the hands of Bhimasena. To Drona’s son the thought of idleness while Dussasana was being slain was unendurable; saying to himself, ‘ Better to be untrue to-a vow th@n to see the Kaurava prince die,’ he was about to seize his weapons again, but a voice from heaven was heard crying, ‘O great son of Bharadvaja, ill is it for you to break your plighted word.’ Though Kripa«rejoiced that a’ celestial voice had saved Asvatthama from a sin, Asvatthama lamented this heavenly intervention which hindered him from battle. To his uncle Kripa he said, ‘ Fool that I was to give way to anger that has rendered my strength of no avail! Do you, at least, take your stand by Duryodhana’s side.’ And, together, uncle and nephew went to the battlefield.</p>
+<p>As they reached it Kaurava soldiers fled in all directions, throwing down their arms in terror at the sight of Bhimasena drenched with Dussasana’s blood. Kripa and Karna stood side by side, and on them Arjuna from his chariot was pouring a ceaseless shower of arrows. Bhimasena cried, ‘Oh, you Kaurava warriors, who in terror at the sight of me have cast down your swords and spears, your bows and arrows, be not afraid. I have as yet fulfilled but one part of my vow. I, the slave of Duryodhana, won on a throw of the dice, hold you all as witnesses |! I have torn open the broad breast of Dussasana, the insulter of Draupadi, and at my deed Karna and Salya looked on, while Duryodhana stood with his bow drawn and made no move to help.’</p>
+<p>Meanwhile, Duryodhana was so wounded by Arjuna’s arrows that he swooned in pain; and his charioteer, fearing that Bhimasena would kill his master too, quickly drove the chariot far from the battle-field to the shade of a banyan tree, through which a cool breeze from a lake blew. When Duryodhana came to, he cried, yet not knowing what he saw, ‘ That vile Bhimasena cannot harm my brother, so long as I am alive. Dussasana, fear not! I am coming to your rescue’; and ordered the charioteer to drive him straight to Dussasana. But the charioteer answered that the horses were unfit to draw the chariot; and Duryodhana got down from the chariot and would have forced his way through the dense lines of his enemies, relying on his mace, had not the charioteer falling at his master’s feet told him that Bhimasena had fulfilled his vow and departed from the field of battle. Then Duryodhana broke out into fierce lamentations: ‘Child Dussasana, who didst insult the Pandavas at my command; young hero, who didst as a child so often rest thy head upon my lap, who wast next in rank to me alone, art thou then gone? Dost thou not hear my call?’</p>
+<p>On the field of battle all was confusion. Some lay writhing in agony; others left the fight to draw out the arrow-heads embedded in their flesh. At one spot stood the mother of a hero and his wife, clad in red robes and adorned with resplendent jewels. Elsewhere a_ troop of soldiers wept, forgetful of their wounds, gazing at their master’s riderless horse. And Duryodhana, chief of a host of warriors, who at the outset had eleven armies at his command, he, the eldest of a hundred brothers, aided by the great heroes, Bhishma, Drona, Salya, Karna, Kripa and Asvatthama, had disappeared from the plain. Verily the crimes of the-Kauravas,‘their attempt to burn the Pandavas in a house of lac and to kill Bhimasena with poisoned dishes, their cheating with the dice, and last of all, their outrageous treatment of Draupadi, had borne bitter fruit !</p>
+<p>Next day the battle was renewed. Karna, furious at the death of Dussasana, attacked Bhimasena with a ceaseless shower of arrows. The warriors, horses, and elephants of the contending hosts raised such a cloud of dust that the heavens were obscured. The sound of the straining bows was as the rumble of thunderclouds; the arrows fell like rain, and, striking the armour, flashed like lightning. Into this chaos rode Arjuna to help his elder brother. His magnificent chariot, distinguished from others by the figure of a monkey on his standard, was driven by Vasudeva, who, while he drove, bore his discus and his conch, his mace and his sword. Karna’s son, Vrishasena, discharged arrows without number upon Arjuna’s chariot, so that it resembled a tree hidden by swarming bees.</p>
+<p>To him said Arjuna, gently smiling, ‘ Vrishasena, even your father dare not face me, when roused to anger, get thee gone, child, and fight with boys of thine own age.’ To this speech Vrishasena answered with another volley of arrows that sharply stung Arjuna. Maddened with the pain, the Pandava bent his famous bow, Gandiva, and let fly such a multitude of arrows that the battle-field turned dark. Vrishasena replied with a volley more wonderful to behold, for his hand moved from quiver to bow and back from bow to quiver so quickly that the movement was invisible. The warriors on both sides stopped to witness the combat and cried, ‘Well done, Vrishasena, well done!’ Karna looked on, his heart torn by conflicting joy, rage and pity. But Arjuna, incensed by the shouts of the hosts launched such 4 terrible volley that Vrishasena’s chariot was shattered and his bow cut in two. Thereupon Karna stayed tor a time his assault on Bhimasena and levelled his bow at Arjuna, that his son might call up another chariot. Once more equipped and shouting his war-cry, young Vrishasena attacked Arjuna again. And Arjuna, careless of the young hero’s arrows, took a javelin tinkling with golden bells and bright as the cloudless sky and hurled it at him. The sight of the flying dart startled the father, so that his bow fell from his hands; and Bhimasena, in his delight, uttered a loud lioncry. But Vrishasena, when it was yet half-way to him, broke the javelin into three parts with his arrows. The war-drums blared, the soldiers shouted, ‘ Well done !’ and a shower of flowers fell from the sky.</p>
+<p>Karna asked Bhimasena for a short respite that they both might watch the marvellous archery of the two warriors. Bhimasena consented and they desisted from their duel and became spectators. Arjuna, infuriated when he saw his javelin cut to pieces, cried, ‘ Duryodhana, and other Kaurava princes, Karna, master of craftiness, and all you who do battle from chariots, my son Abhimanyu was surrounded when alone, and was done to death when I was afar. But I will slay this Vrishasena in the very presence ofdiis father.’ So saying he bent Gandiva and released the string with a crash as of thunder, and from the bow flowed two streams of arrows. Then, not the sky, not the king of the Angas, not his hero son, not their chariots, not the field of battle, not the standards, not the tents, not the soldiers could be seen. When the shower of arrows ceased, the Pandava heroes uttered resounding cries of joy; but the Kauravas lamented loudly ‘Woe, woe! our prince Vrishasena is slain.’ And there lay the young warrior, stretched on his chariot, pierced to the heart by a fatal arrow; his charioteer and his horses were slain; his umbrella, bow, chowries and standard were all shattered.</p>
+<p>Tears rolled from Karna’s eyes. Heedless of other foes, he directed all his shafts against Arjuna. Bhimasena, Nakula, Sahadeva and the allies of the Pandavas, surrounded that hero’s chariot, to protect him from the onslaught of Karna, maddened by his son’s death. But ere long the horses of Karna’s chariot were wounded by the Pandava’s arrows, and Karna descended from his chariot, and, before another could be brought to him, dipping the point of an arrow in the blood that streamed from his body, wrote on a piece of cloth this letter: —‘ Hail! Karna, having clasped Duryodhana for the last time, thus writes from the battlefield. You thought I was master of all weapons, and that there was none I could not defeat on the field of battle. I was to you more than your brothers. You deemed that I could conquer the Pandavas; yet have I not been able to kill the foe of Dussasana. Seek therefore the sedress of your wrongs, I beg of you, by the prowess of your own arms or by tears and lamentation.’ Then resolved to die in the fight, he slipped off his armour and once gore attacked Arjuna. When Duryodhana read Karna’s missive, he was enraged allthe moré against the Pandavas and called for his chariot to take his place in the battle-field; but before it could be brought to him, Dhritarashtra and Gandhari, his father and mother, sought him out that they might urge him to withdraw from the contest. They begged him to abandon pride and make peace with the Pandavas. But Duryodhana refused to give up the fight, though many of his supporters had been killed.</p>
+<p>While they were still discussing the matter, there was heard from the battle-field the loud blare of trumpets, mingled with cries of woe. Duryodhana besought his father to let him return to the battle-field before news of further calamity should arrive. But Dhritarashtra asked him if secret means to destroy the enemy could not be devised. Duryodhana made answer, ‘ My foes have killed my brethren before my eyes; surely they do not deserve death by treachery. Let but destiny be impartial, and I shall yet rid the earth of the Pandavas.’</p>
+<p>At this moment was heard a voice from the battle-field, crying, ‘ Warriors, bear to the chief of the Kauravas the news that the battle has again commenced. Evil news ought not to be hidden; by bold action disaster should be prevented. Salya has cast aside his whip and reins; his body is covered with arrows bearing Arjuna’s name. The horses unguided,draw the empty chariots along the well-worn tracks of the field of battle. Salya tells all who ask such news of the king of the Angas as is a dagger to the hearts of the Kauravas.’</p>
+<p>Duryedhana stood Awhile perplexed at the meaning of the cry, when a charioteer entered, fell at his feet, and said, ‘O Prince, Salya has returned with Karna’s empty chariot.’ Thereupon Dhritarashtra said, ‘He who was our mainstay after Bhishma and Drona, even he is now gone; and my own son, Duryodhana, is without a friend.’ Duryodhana lamented, ‘ Karna, speak to me, as you were wont to do, words to delight the ear. Will you thus leave your friend, who was never parted from you, and never harmed you? O Father, now that the lord of the Angas is gone, my very breath is shame. No more time will I waste in idle tears, but will go forth to destroy the race of him who slew Karna.’ He asked the charioteer how the feat, deemed impossible, of slaying Karna, had been achieved; and the charioteer told him how, when Karna’s chariot stuck in the thick dust of the plain, Arjuna shot him down with his arrows. Gandhari asked Duryodhana whether he would first fight with Bhimasena; but he answered that he would first kill with his arrows the caitiff who had.slain Karna.</p>
+<p>He ordered his chariot to be brought up. Before he went, his parents asked whom he would appoint as his commander-in-chief, Salya or Asvatthama. ‘ Neither,’ said he, ‘for I will be my own general.’ While they yet talked, Bhimasena and Arjurfa were seen driving to where they sat. Duryodhana would have sent his parents in a chariot for safety to their own tents; but Dhritarashtra desired to stay and meet the visitors. Arjuna bowed to the aged pair and said, Here bows before you the Pandava who slew Karna, on whose prowess your sons relied.’ Bhimasena said, ‘ Here bows before you Bhimasena, who shed the blood of Dussasana and will yet break the thigh of Duryodhana.’ Dhritarashtra replied in anger, ‘ Bhimasena, unchivalrous of mind, wherever Kshattriyas meet to fight, some triumph and others suffer defeat or death. Why do you insult us with these boastful words?’ Bhima replied, ‘Father, I speak not through pride or insolence; but I announce this to you, since you calmly witnessed that execrable insult to Draupadi, when she was dragged before your assembly by the hair of her head.’ Duryodhana said, ‘ The wife of the Pandavas, who became my slave by the verdict of the dice, was so treated in my father’s assembly at my orders. Your boasts are out of place till you defeat me in equal fight. ’</p>
+<p>He would have straightway fought Bhimasena, but that his father held him back. Arjuna spoke again, ‘ My noble brother, he knows not what he says. His mind is full of sorrow for the death of his hundred brothers; wherefore he bravely slays us both with words. Take no heed of his ravings.” And Bhimasena said to Duryodhana, ‘Thou blot on the race of Bharata, I would have killed thee here, had not these elders hindered me. Thou art fit only to shed tears like a woman! Thou’didst look on while I rent thy brother’s chest, and didst nothing to save him.’ Duryodhana retorted, ‘ Thou vile wretch, my slave by the chance of the dice, than brutal Pandava, I am not skilled at boasting ; yet I vow‘ that I shall stretch thee on the battle-field and ‘smash thy bones with my mace.’ And Bhimasena no less fiercely said, ‘Hear thou my vow also; before sunset will I pound thy thigh-bone with my club, plant my foot on thy head and daub my body with thy blood, as with sandal-paste, even to the tips of my nails.’.</p>
+<p>At this moment was heard the proclamation of Yudhishthira on the battle-field, ‘ Hear, O Bhimasena and Arjuna; the illustrious Yudhishthira commands that kinsmen place on the funeral pyre the bodies of kinsmen killed in the fight, that water be offered to their departed souls and that, when the sun has set, for this day the battle shall cease.’</p>
+<p>From another part of the field was heard the loud challenge, ‘ Behold, I take up again my bow that was laid aside in my wrath with Karna. Arjuna, great have been your exploits on the battle-field; turn now to me who have not forgotten the graceless slaying of my father.’ These words heartened Dhritarashtra who counselled Duryodhana to welcome Asvatthama with respect. And Duryodhana rose and offered a seat to his guru’s son. ‘ Duryodhana’ said Asvatthama, ‘Karna, despite his fair words, did nothing ; but, I, the son of Drona, have come; you need no longer fear that your foes will escape punishment.’ ®* Son of my preceptor,’ Duryodhana replied, ‘ Will you not stay till I, too, am dead? For Karna and Duryodhana are one, in death as in life.’ Plainly there lingered in Duryodhana’s mind a partiality for Karna. Asvatthama was wroth arid retired in dudgeon. But Dhritarashtra sent a*messenger after him to say, ‘My son in his grief uttered harsh words; yet remember that you are his fosterbrother and that I have ever cherished you as much as him. Forget, therefore, the words he has spoken in his excessive love for Karna, and remember only that your father was treacherously made to lay aside his arms and, when unarmed, was slain with contumely: this itis your duty to avenge.’ So saying the aged king and queen rose and departed to the tent of Salya, king of the Madras.</p>
+<p>When the battle was resumed, Yudhishthira met and slew Salya, the lord of the Madras; the royal family of Gandhara fell victims to Sahadeva’s weapons; the Kaurava warriors fled from the field, routed by fierce Dhrishtadyumna. Then Kripa and Asvatthama retired from the fight. Duryodhana, left alone and fearing that Bhimasena would kill him before sunset, fled and hid himself. Bhima and Arjuna, seated in one chariot, driven by Vasudeva, made search for him through the whole land of Samantapanchaka, where, of old, Parasurama destroyed the Kshattriyas and filled five lakes with their blood. As they drove, Arjuna sighed deeply in his disappointment. Bhimasena would cast at his club glances from his blazing eyes that were as the lightning flashes in the rainy season; and Vasudeva cursed the perversity of fate that let the object of their vengeance slip from their hands.</p>
+<p>Yudhishthira retired to his tent; he thought that after they had crossed the great ocean of Bhimasena’s heroism,‘after they had put out the fire of Drona’s skill, after they had crushed the serpent Karna, after they had despatched Salya to Svarga, when there was but little to complete their victory, it was hard that the vow of his brother to slay Duryodhana before sunset should put their lives again in jeopardy. Forthwith he ordered that strict search should be made for the Kaurava’s footprints, and his place of refuge should be traced.</p>
+<p>Then there came a man to Bhimasena, to tell him of what he had seen: on the margin of the great lake near by, footprints showed that two men had entered into the lake and that one of them had returned, but not the other. Guided by him, Vasudeva, Bhimasena and Arjuna and their company went to the lake. Krishna, who recognized the footprints as Duryodhana’s, told the rest how Duryodhana had practised long suspension of his breath; he must be lying hidden in the bed of the lake. Bhimasena forthwith entered the lake and flogged the water with his club till it overflowed its banks. In tones of thunder he cried, ‘ Thou boaster of thy valour, which yet thou art without, thou base son of Dhritarashtra, who didst order the public insult of Draupadi, dost thou now lie hid in the ooze of the lake for fear of me? The fire of Draupadi’s wrath has been fairly quenched, since the wives of so many K4uravas slain have perforce unloosed their tresses and lamented. Thou didst see the blood gush from Dussasana’s breast when I rent it asunder. Art thou so cowardly that thou darest not avenge his death on me?. DURYODHANA IN THE LAKE</p>
+<p>Bhimasena shook the water of the lake even as the Lord stirred the Ocean of Milk with the Mandara Mountain. And Duryodhana hastily rose from the bed of the mere, and balancing his mace on his hand, said, ‘ Fool, didst thou think that Duryodhana lay hidden through fear? Know that, ashamed to rest in the presence of the folk before accomplishing my vow to kill the sons qf Pandu, I came hither to take repose beneath the waters of the lake.’ Both Duryodhana and Bhimasena came out of the water for the combat; but when the former saw the battle-field covered with broken chariots and mangled bodies of men, horses and elephants, he sat down and sighed deeply; and Bhimasena said to him, ‘ Lord of the Kauravas, away with grief at the sight of your kinsmen slain or at the thought that the Pandavas are unhurt ; come rather and fight with whomsoever of us thou deemest to be a warrior worthy of thee.’ To him Duryodhana answered, ‘ Arjuna slew Karna, and thou didst kill Dussasana. The one is therefore as much my foe as the other. But, since thou, Bhimasena, art a lover of adventure, I will do battle with thee. ’ Then whirling their clubs they started a mortal combat.</p>
+<p>As the fight went on, Krishna sent a messenger to Yudhishthira and Draupadi to tell them that Bhima had Duryodhana in his grasp, so that Draupadi migtit very soon bind her tresses. Yudhishthira immediately ordered auspicious rites to be performed for Bhimasena’s success. But shortly after a Rakshasa, by name Charvaka, disguised as an ascetic, entered Yydhishthira’s presence and, having beert bathed and fed, he, little by little, as if unwillingly, unfolded this tale :—‘ Duryodhana and Bhimasena were engaged in fierce duel of which Balarama, Duryodhana’s gure, was for long a spectator. At last, impelled y love for his pupil, Krishna’s elder brother gave him secret counsel, whereby he killed Bhimasena and so avenged Dussasana’s death. Arjuna, in rage and grief, threw down his magic bow and, though Vasudeva strove to dissuade him, challenged Duryodhana to a duel with clubs. Balarama, foreseeing that Arjuna would be killed in the fight, induced Krishna to mount his chariot and drove off to Dvaraka.’</p>
+<p>Draupadi dropped into a swoon at the tale. Yudhisthira burst out into lamentations :—‘ Child Bhimasena, our succour in the dangers of our forest life, in devotion to me thou didst take slavery as thy lot, when I, yielding to my mad gambler’s passion, staked thy liberty and lost. Hast thou deserted me?’ When Draupadi revived, she mourned; ‘ My lord, thou didst promise to bind up my braid. Is it fitting for a Kshattriya to neglect to fulfil his promises? Let me mount the funeral pyre and follow my lord Bhima whither he has gone.’ And Yudhishthira said that, since he could not endure to see Bhimasena and Arjuna covered with gore, he would mount the funeral pyre. Just then they heard the frightful sound of a conzh blown afar by some one elated with the pride of strength. Resolved to die before further evil news reached him, Yudhishthira sent a message to Sahadeva beseeching hjm and Nakula not to follow in the path of their elder bréthers, but to live to perform the Sraddha of their parents.</p>
+<p>As the time for them to mount the pyre approached and as their determination was strong, the royal servants threw themselves in front of Yudhishthira and Draupadi, begging them not to immolate themselves. But they would not listen. Yudhishthira performed the necessary ablutions and, taking handful after handful of water, offered each saying, ‘ This handful of water I offer to Bhishma, our elder, son of Ganga; this to Santanu, our great grandsire; this to Vichitravirya, our grandsire; and this to Pandu, our revered father. This I offer to Bhimasena ; stay awhile, child, for soon shall I come to share it with you. Dear Bhimasena, you ever gave me the right of elder birth and followed me in all things: how comes it then that you drink the water of funeral oblation before me?’ After he had spoken, and when Draupadi had offered water to Bhimasena and to Arjuna, Yudhishthira had a sudden omen that good news was at hand. Shortly a cry was heard that Duryodhana, his body and clothes covered with blood and holding in his hand his terrible, blood-stained club, was approaching in search of Draupadi. Yudhishthira forthwith ordered his bow and arrows to be brought that he might resist the Kaurava. It was an error; for, it was Bhimasena and not Duryodhana who entered and said, ‘I am neither a Rakshasa nor a Bhuta, but a Kshattriya who has fulfilled his vow. Ye warriors, why do you thus crouch in fear? Tell me where Draupadi can be found,’ He would have seized her by the hair, had not Yudhishthira, still mistaking him for Duryodhana, grappled with him as for a deadly struggle. The servants were wiser than he and cried that it was not the Kaurava, but Bhimasena, come as a_ victor having accomplished his vow.</p>
+<p>Bhima then spoke, ‘ I have hurled Duryodhana to the ground and bathed my body with his blood. He no lqnger lives; the kingship has come to you, my elder brother.’ And Yudhishthira loosed his hold on Bhimasena and embraced him with joy. Bhimasena turned to Draupadi and said, ‘ Queen, daughter of the Panchala king, good fortune smiles upon you, now that the race of your enemies is all destroyed. Shrink not from me, thus covered with blood. Remember my vow, that I would bind your braid with hands stained with the blood of Duryodhana.’ So saying, he gathered the dishevelled tresses hanging from her head, braided them and tied them up.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0143.jpg" alt="Page 143 of the scan: a picture, a plate or a page with little text." loading="lazy" width="504" height="766">
+<figcaption><strong>Scan page 143.</strong> Page 143 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 121–147 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tales_from_Hindu_Drama:_Being_Stories_of_Sanskr.../nid=3070160">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-triumph-of-true-love.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. THE TRIUMPH OF TRUE LOVE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. THE TRIUMPH OF TRUE LOVE
+</div>
+</div>
+</a>
+<a href="notes.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
